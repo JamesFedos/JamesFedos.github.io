@@ -1,49 +1,121 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>James Fedos | Official Website</title>
 
-<meta name="description" content="James Fedos is a Filipino-American novelist, actor, and founder of Fedos Literary & Strategic Writing. Author of Abort Condition, No Safe Landing, and The City That Couldn't Sleep.">
+<title>James Fedos | Novelist, Actor, Strategic Writer & Founder</title>
+
+<meta name="description" content="Official website of James Fedos, Filipino-American novelist, actor, Coast Guard veteran, strategic writer, and founder of Fedos Literary & Strategic Writing. Explore his novels, interviews, publications, acting career, and entertainment projects.">
+
+<meta name="author" content="James Fedos">
+<meta name="robots" content="index, follow">
 
 <link rel="canonical" href="https://jamesfedos.com/">
 
 <meta property="og:type" content="profile">
-<meta property="og:title" content="James Fedos | Novelist, Actor & Founder">
-<meta property="og:description" content="Official website of James Fedos, Filipino-American novelist, actor, and founder of Fedos Literary & Strategic Writing.">
+<meta property="og:title" content="James Fedos | Novelist, Actor, Strategic Writer & Founder">
+<meta property="og:description" content="Fifteen completed novels. Published author, actor, strategic writer, and founder of Fedos Literary & Strategic Writing. Words that endure. Stories that move.">
 <meta property="og:url" content="https://jamesfedos.com/">
+<meta property="og:site_name" content="James Fedos">
 <meta property="og:image" content="https://jamesfedos.com/James%20Hayes%20pose.JPG">
 <meta property="og:image:alt" content="James Fedos">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="James Fedos | Official Website">
+<meta name="twitter:description" content="Novelist, actor, strategic writer, and founder of Fedos Literary & Strategic Writing.">
+<meta name="twitter:image" content="https://jamesfedos.com/James%20Hayes%20pose.JPG">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://jamesfedos.com/#person",
-  "name": "James Fedos",
-  "alternateName": "James Patrick Hayes",
-  "url": "https://jamesfedos.com/",
-  "image": "https://jamesfedos.com/James%20Hayes%20pose.JPG",
-  "description": "Filipino-American novelist, actor, and founder of Fedos Literary & Strategic Writing.",
-  "jobTitle": [
-    "Novelist",
-    "Actor",
-    "Founder"
-  ],
-  "sameAs": [
-    "https://www.instagram.com/jamespatrickhayes/",
-    "https://www.imdb.com/name/nm7944511/"
-  ],
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Fedos Literary & Strategic Writing",
-    "url": "https://jamesfedos.com/"
-  }
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jamesfedos.com/#person",
+      "name": "James Fedos",
+      "url": "https://jamesfedos.com/",
+      "image": "https://jamesfedos.com/James%20Hayes%20pose.JPG",
+      "description": "Filipino-American novelist, actor, United States Coast Guard veteran, strategic writer, and founder of Fedos Literary & Strategic Writing.",
+      "jobTitle": [
+        "Novelist",
+        "Actor",
+        "Strategic Writer",
+        "Founder"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/jamespatrickhayes/",
+        "https://www.imdb.com/name/nm7944511/"
+      ],
+      "worksFor": {
+        "@id": "https://jamesfedos.com/#organization"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "name": "James Fedos - Writing and Finding Purpose",
+          "url": "https://www.youtube.com/watch?v=keioMiP0Zfs",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Veterans Breakfast Club"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://jamesfedos.com/#organization",
+      "name": "Fedos Literary & Strategic Writing",
+      "url": "https://jamesfedos.com/",
+      "logo": "https://jamesfedos.com/Feos%20Literary%20Logo.png",
+      "founder": {
+        "@id": "https://jamesfedos.com/#person"
+      },
+      "description": "Founder-led literary and strategic writing company developing original intellectual property and providing professional writing services."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jamesfedos.com/#website",
+      "name": "James Fedos",
+      "url": "https://jamesfedos.com/",
+      "publisher": {
+        "@id": "https://jamesfedos.com/#organization"
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "What Acting Teaches Novelists About Writing Characters for the Screen",
+      "url": "https://raindance.org/what-acting-teaches-novelists-about-writing-characters-for-the-screen/",
+      "author": {
+        "@id": "https://jamesfedos.com/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Raindance"
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Writing a Villian: Ashes of Sherwood",
+      "url": "https://nottinghamcityofliterature.com/blog/writing-a-villian-ashes-of-sherwood/",
+      "author": {
+        "@id": "https://jamesfedos.com/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Nottingham City of Literature"
+      }
+    }
+  ]
 }
 </script>
 
 <style>
+
+*{
+box-sizing:border-box;
+}
 
 body{
 margin:0;
@@ -61,32 +133,51 @@ padding:20px;
 
 header img{
 width:150px;
+max-width:100%;
+height:auto;
 }
 
 nav{
 background:#1b1b1b;
 padding:15px;
-text-align:center;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px 30px;
 }
 
 nav a{
 color:#d4af37;
 text-decoration:none;
-margin:0 15px;
 font-weight:bold;
+}
+
+nav a:hover,
+nav a[aria-current="page"]{
+color:white;
+}
+
+a{
+color:#d4af37;
+}
+
+a:focus-visible{
+outline:2px solid white;
+outline-offset:5px;
 }
 
 .hero{
 max-width:1100px;
 margin:auto;
-padding:50px 40px;
+padding:60px 40px;
 text-align:center;
 }
 
 .hero h1{
 color:#d4af37;
-font-size:3em;
-margin-bottom:5px;
+font-size:3.5em;
+line-height:1.2;
+margin-bottom:10px;
 }
 
 .hero h2{
@@ -97,16 +188,24 @@ margin-top:0;
 }
 
 .hero-photo{
-width:240px;
+width:260px;
+max-width:100%;
+height:auto;
 border-radius:12px;
 margin:30px auto;
 display:block;
 }
 
 .hero p{
-max-width:800px;
-margin:30px auto;
+max-width:850px;
+margin:25px auto;
 font-size:1.15em;
+}
+
+.tagline{
+color:#d4af37;
+font-style:italic;
+font-size:1.3em;
 }
 
 .button{
@@ -117,49 +216,230 @@ padding:12px 24px;
 text-decoration:none;
 font-weight:bold;
 border-radius:6px;
-margin-top:20px;
+margin-top:15px;
+}
+
+.button:hover{
+background:#f5f5f5;
+color:#111;
+}
+
+.button-secondary{
+background:transparent;
+color:#d4af37;
+border:1px solid #d4af37;
+}
+
+.actions{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
 }
 
 .section{
 max-width:1100px;
 margin:auto;
-padding:50px 40px;
+padding:45px 40px;
 }
 
-.section h2{
+.section h2,
+.section h3{
 color:#d4af37;
+line-height:1.4;
+}
+
+.section-title{
+font-size:2em;
+margin-top:0;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin:25px 0;
+}
+
+.stat{
+background:#1b1b1b;
+border-top:2px solid #d4af37;
+padding:25px 15px;
+text-align:center;
+}
+
+.stat strong{
+display:block;
+color:#d4af37;
+font-size:2.5em;
+line-height:1.3;
+}
+
+.stat span{
+color:#ddd;
 }
 
 .books{
-display:flex;
-justify-content:space-between;
-flex-wrap:wrap;
-gap:25px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
 margin-top:30px;
 }
 
-.books img{
+.book{
+text-align:center;
+}
+
+.book img{
 width:200px;
+max-width:100%;
+height:auto;
 border-radius:8px;
+}
+
+.book h3{
+margin-bottom:0;
+}
+
+.book p{
+color:#bbb;
+margin-top:5px;
 }
 
 .feature{
 display:flex;
 gap:40px;
 align-items:center;
-margin-top:40px;
+margin-top:30px;
 flex-wrap:wrap;
 }
 
 .feature img{
 width:260px;
+max-width:100%;
+height:auto;
 border-radius:8px;
+}
+
+.feature-content{
+flex:1;
+min-width:250px;
+}
+
+.card{
+background:#1b1b1b;
+padding:30px;
+margin-top:25px;
+border-left:4px solid #d4af37;
+}
+
+.card h3{
+margin-top:0;
+}
+
+.eyebrow{
+color:#d4af37;
+font-size:0.8em;
+font-weight:bold;
+text-transform:uppercase;
+letter-spacing:2px;
+}
+
+.video-container{
+position:relative;
+width:100%;
+aspect-ratio:16/9;
+background:#000;
+margin:25px 0 10px;
+overflow:hidden;
+}
+
+.video-container iframe{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+border:0;
+}
+
+.media-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+.media-grid .card{
+margin-top:0;
+}
+
+.cta{
+background:#1b1b1b;
+border:1px solid #d4af37;
+padding:40px;
+text-align:center;
 }
 
 footer{
 text-align:center;
-padding:35px;
-color:#888;
+padding:35px 20px;
+color:#aaa;
+border-top:1px solid #292929;
+}
+
+footer a{
+margin:0 10px;
+}
+
+@media(max-width:700px){
+
+.hero,
+.section{
+padding:35px 20px;
+}
+
+.hero h1{
+font-size:2.6em;
+}
+
+.stats{
+grid-template-columns:1fr;
+gap:12px;
+}
+
+.books{
+grid-template-columns:1fr;
+}
+
+.media-grid{
+grid-template-columns:1fr;
+}
+
+.feature{
+justify-content:center;
+}
+
+.feature-content{
+min-width:0;
+}
+
+.card,
+.cta{
+padding:22px;
+}
+
+nav{
+gap:10px 18px;
+}
+
+.actions{
+flex-direction:column;
+}
+
+.button{
+text-align:center;
+}
+
 }
 
 </style>
@@ -170,13 +450,16 @@ color:#888;
 
 <header>
 
-<img src="Feos Literary Logo.png" alt="Fedos Literary & Strategic Writing">
+<a href="index.html" aria-label="James Fedos homepage">
+<img src="Feos Literary Logo.png"
+alt="Fedos Literary & Strategic Writing">
+</a>
 
 </header>
 
-<nav>
+<nav aria-label="Main navigation">
 
-<a href="index.html">Home</a>
+<a href="index.html" aria-current="page">Home</a>
 <a href="about.html">About</a>
 <a href="books.html">Books</a>
 <a href="projects.html">Projects</a>
@@ -187,67 +470,479 @@ color:#888;
 
 </nav>
 
-<div class="hero">
+<main>
+
+<section class="hero">
 
 <h1>James Fedos</h1>
 
-<h2>Thriller Author • Historical Novelist • Actor • Strategic Ghostwriter</h2>
+<h2>
+Novelist &bull; Actor &bull; Strategic Writer &bull; Founder
+</h2>
 
-<img src="James Hayes pose.JPG" class="hero-photo" alt="James Fedos (James Patrick Hayes), Filipino-American novelist, actor, and founder of Fedos Literary & Strategic Writing" title="James Fedos — Novelist and Actor" width="600" loading="eager" fetchpriority="high">
+<img src="James Hayes pose.JPG"
+class="hero-photo"
+alt="James Fedos, Filipino-American novelist, actor, and founder of Fedos Literary & Strategic Writing"
+title="James Fedos — Novelist and Actor"
+width="600"
+loading="eager"
+fetchpriority="high">
 
-<p>
-
-Stories built on power, consequence, history, and the people forced to make impossible decisions when the systems around them begin to fail.
-
+<p class="tagline">
+Words that endure. Stories that move.
 </p>
 
-<a class="button" href="books.html">Explore My Books</a>
+<p>
+Stories built on power, consequence, history,
+and the people forced to make impossible decisions
+when the systems around them begin to fail.
+</p>
+
+<p>
+James Fedos is a Filipino-American novelist,
+actor, United States Coast Guard veteran,
+strategic writer, and founder of Fedos Literary
+&amp; Strategic Writing. His work spans literature,
+entertainment, historical research, and professional
+storytelling.
+</p>
+
+<div class="actions">
+
+<a class="button" href="books.html">
+Explore the Books
+</a>
+
+<a class="button button-secondary" href="media.html">
+Media &amp; Interviews
+</a>
+
+<a class="button button-secondary" href="contact.html">
+Professional Inquiries
+</a>
 
 </div>
 
-<div class="section">
+</section>
 
-<h2>Published Books</h2>
+<section class="section" aria-label="Literary portfolio highlights">
+
+<div class="stats">
+
+<div class="stat">
+<strong>15</strong>
+<span>Completed Novels</span>
+</div>
+
+<div class="stat">
+<strong>3</strong>
+<span>Published Novels</span>
+</div>
+
+<div class="stat">
+<strong>15</strong>
+<span>Novels Listed on Rightscenter</span>
+</div>
+
+</div>
+
+<p>
+An expanding portfolio of original intellectual
+property spanning historical fiction, political
+thrillers, aviation suspense, speculative fiction,
+and interconnected literary franchises.
+</p>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Published Books</h2>
 
 <div class="books">
 
-<img src="No safe landing book cover design.jpeg">
+<article class="book">
 
-<img src="Abort Condition.jpg">
+<a href="books.html">
+<img src="No safe landing book cover design.jpeg"
+alt="No Safe Landing by James Fedos"
+loading="lazy">
+</a>
 
-<img src="The City That Couldn't Sleep.jpg">
+<h3>No Safe Landing</h3>
+<p>Aviation Thriller</p>
+
+</article>
+
+<article class="book">
+
+<a href="books.html">
+<img src="Abort Condition.jpg"
+alt="Abort Condition by James Fedos"
+loading="lazy">
+</a>
+
+<h3>Abort Condition</h3>
+<p>Political Thriller</p>
+
+</article>
+
+<article class="book">
+
+<a href="books.html">
+<img src="The City That Couldn't Sleep.jpg"
+alt="The City That Couldn't Sleep by James Fedos"
+loading="lazy">
+</a>
+
+<h3>The City That Couldn't Sleep</h3>
+<p>Speculative Fiction</p>
+
+</article>
 
 </div>
 
+<a class="button" href="books.html">
+Explore the Literary Catalog
+</a>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Featured Interview</h2>
+
+<div class="card">
+
+<p class="eyebrow">
+Veterans Breakfast Club | November 2026
+</p>
+
+<h3>James Fedos – Writing and Finding Purpose</h3>
+
+<p>
+In conversation with the Veterans Breakfast Club,
+James Fedos discusses his journey from military
+service to literature, the enduring importance
+of leadership, and discovering renewed purpose
+through storytelling.
+</p>
+
+<div class="video-container">
+
+<iframe
+src="https://www.youtube-nocookie.com/embed/keioMiP0Zfs"
+title="James Fedos - Writing and Finding Purpose | Veterans Breakfast Club"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen>
+</iframe>
+
 </div>
 
-<div class="section">
+<a class="button"
+href="https://youtu.be/keioMiP0Zfs"
+target="_blank"
+rel="noopener noreferrer">
+Watch on YouTube
+</a>
 
-<h2>Featured Project</h2>
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Selected Publications &amp; Media</h2>
+
+<div class="media-grid">
+
+<article class="card">
+
+<p class="eyebrow">Film &amp; Entertainment</p>
+
+<h3>Raindance Film Festival</h3>
+
+<p>
+<strong>
+What Acting Teaches Novelists About Writing
+Characters for the Screen
+</strong>
+</p>
+
+<p>
+Exploring the relationship between performance,
+character development, literature, and cinematic
+storytelling.
+</p>
+
+<a class="button"
+href="https://raindance.org/what-acting-teaches-novelists-about-writing-characters-for-the-screen/"
+target="_blank"
+rel="noopener noreferrer">
+Read the Article
+</a>
+
+</article>
+
+<article class="card">
+
+<p class="eyebrow">International Literary Publication</p>
+
+<h3>Nottingham City of Literature</h3>
+
+<p>
+<strong>
+Writing a Villian: Ashes of Sherwood
+</strong>
+</p>
+
+<p>
+An exploration of the man behind the Sheriff
+of Nottingham and the historical origins of
+one of literature's most recognizable villains.
+</p>
+
+<a class="button"
+href="https://nottinghamcityofliterature.com/blog/writing-a-villian-ashes-of-sherwood/"
+target="_blank"
+rel="noopener noreferrer">
+Read the Article
+</a>
+
+</article>
+
+</div>
+
+<a class="button" href="media.html">
+View All Media &amp; Publications
+</a>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Flagship Adaptation Project</h2>
 
 <div class="feature">
 
-<img src="Ashes of Sherwood Book Cover.png">
+<img src="Ashes of Sherwood Book Cover.png"
+alt="Ashes of Sherwood by James Fedos"
+loading="lazy">
 
-<div>
+<div class="feature-content">
 
 <h2>Ashes of Sherwood</h2>
 
-<p><strong>Not all legends are born. Some are forged in ashes.</strong></p>
+<p>
+<strong>
+Not all legends are born. Some are forged in ashes.
+</strong>
+</p>
 
-<p>A dark historical thriller exploring the rise of the Sheriff of Nottingham long before Robin Hood becomes legend.</p>
+<p>
+Before Robin Hood. Before the familiar legend.
+There was Kaelen.
+</p>
 
-<p><strong>Status:</strong> Novel completed. Television adaptation in development.</p>
+<p>
+A mature historical drama exploring the transformation
+of an honorable young man into the figure who will
+become the Sheriff of Nottingham.
+</p>
+
+<p>
+<em>Ashes of Sherwood</em> is not a Robin Hood retelling.
+It is an original origin story set before the familiar
+legend begins.
+</p>
+
+<p>
+<strong>Status:</strong> Completed novel with a
+television adaptation concept.
+</p>
+
+<a class="button" href="projects.html">
+Explore Film &amp; Television Projects
+</a>
 
 </div>
 
 </div>
 
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Acting &amp; Entertainment</h2>
+
+<div class="card">
+
+<p>
+James Fedos brings firsthand acting experience
+to his literary work, connecting performance,
+character development, and visual storytelling
+across literature and entertainment.
+</p>
+
+<h3>Professional Acting Representation</h3>
+
+<p>
+<strong>Oscar Gonzalez</strong><br>
+OMAC Talent Management<br>
+<a href="mailto:oscar@omacmodels.com">
+oscar@omacmodels.com
+</a><br>
+<a href="tel:+14844266023">
+484-426-6023
+</a>
+</p>
+
+<a class="button" href="actor.html">
+View Acting Profile
+</a>
+
+<a class="button button-secondary"
+href="https://www.imdb.com/name/nm7944511/"
+target="_blank"
+rel="noopener noreferrer">
+View IMDb
+</a>
+
 </div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">
+Fedos Literary &amp; Strategic Writing
+</h2>
+
+<div class="card">
+
+<p class="eyebrow">
+Literature &bull; Entertainment &bull; Professional Writing
+</p>
+
+<p>
+Fedos Literary &amp; Strategic Writing is a founder-led
+literary and strategic writing company developing
+original intellectual property and providing
+professional writing services to discerning clients.
+</p>
+
+<h3>Strategic Writing Services</h3>
+
+<p>
+Confidential, high-level writing support for executives,
+entrepreneurs, organizations, and private clients
+seeking distinctive, authoritative communication.
+</p>
+
+<ul>
+<li>Executive and leadership communications</li>
+<li>Professional ghostwriting</li>
+<li>Strategic narratives and thought leadership</li>
+<li>Editorial and developmental writing</li>
+<li>Long-term confidential writing partnerships</li>
+</ul>
+
+<a class="button" href="services.html">
+Explore Strategic Writing Services
+</a>
+
+<h3>Intellectual Property &amp; Strategic Partnerships</h3>
+
+<p>
+The company's completed literary portfolio creates
+opportunities across publishing, film, television,
+international rights, licensing, and entertainment
+partnerships.
+</p>
+
+<p>
+All fifteen completed novels are listed on Rightscenter,
+supporting discovery by publishing and rights professionals.
+</p>
+
+<p>
+Inquiries from literary agents, producers, production
+companies, publishers, prospective investors, and
+strategic partners are welcome.
+</p>
+
+<a class="button" href="contact.html">
+Business &amp; Partnership Inquiries
+</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="cta">
+
+<h2>Media, Press &amp; Professional Inquiries</h2>
+
+<p>
+For editorial features, literary interviews, entertainment
+opportunities, strategic writing engagements, and
+professional partnerships, contact James Fedos.
+</p>
+
+<div class="actions">
+
+<a class="button"
+href="James%20Fedos%20-%20Media%20Kit.pdf"
+target="_blank"
+rel="noopener noreferrer">
+View Official Media Kit
+</a>
+
+<a class="button button-secondary" href="contact.html">
+Contact James Fedos
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
 
 <footer>
 
-© James Fedos
+<p>
+&copy; 2026 James Fedos. All rights reserved.
+</p>
+
+<p>
+Fedos Literary &amp; Strategic Writing
+</p>
+
+<p>
+<em>Words that endure. Stories that move.</em>
+</p>
+
+<p>
+
+<a href="https://www.imdb.com/name/nm7944511/"
+target="_blank"
+rel="noopener noreferrer">IMDb</a>
+
+<a href="https://www.instagram.com/jamespatrickhayes/"
+target="_blank"
+rel="noopener noreferrer">Instagram</a>
+
+<a href="media.html">Media</a>
+
+<a href="contact.html">Contact</a>
+
+</p>
 
 </footer>
 
