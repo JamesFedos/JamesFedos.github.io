@@ -1,11 +1,83 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About | James Fedos</title>
+
+<title>About James Fedos | Novelist, Actor, Strategic Writer & Founder</title>
+
+<meta name="description" content="Discover the life, literary career, military background, acting experience, and professional accomplishments of James Fedos, Filipino-American novelist, actor, strategic writer, and founder of Fedos Literary & Strategic Writing.">
+
+<meta name="author" content="James Fedos">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://jamesfedos.com/about.html">
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="About James Fedos | Novelist, Actor & Founder">
+<meta property="og:description" content="From United States Coast Guard service to fifteen completed novels, acting, international editorial publications, and strategic writing. Discover the story behind James Fedos.">
+<meta property="og:url" content="https://jamesfedos.com/about.html">
+<meta property="og:site_name" content="James Fedos">
+<meta property="og:image" content="https://jamesfedos.com/James%20Hayes%20pose.JPG">
+<meta property="og:image:alt" content="James Fedos">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About James Fedos">
+<meta name="twitter:description" content="Filipino-American novelist, actor, Coast Guard veteran, strategic writer, and founder.">
+<meta name="twitter:image" content="https://jamesfedos.com/James%20Hayes%20pose.JPG">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": "https://jamesfedos.com/about.html#webpage",
+  "name": "About James Fedos",
+  "url": "https://jamesfedos.com/about.html",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://jamesfedos.com/#person",
+    "name": "James Fedos",
+    "url": "https://jamesfedos.com/",
+    "image": "https://jamesfedos.com/James%20Hayes%20pose.JPG",
+    "description": "Filipino-American novelist, actor, United States Coast Guard veteran, executive ghostwriter, developmental editor, and founder of Fedos Literary & Strategic Writing.",
+    "jobTitle": [
+      "Novelist",
+      "Actor",
+      "Executive Ghostwriter",
+      "Developmental Editor",
+      "Founder"
+    ],
+    "knowsAbout": [
+      "Historical Fiction",
+      "Thriller Fiction",
+      "Strategic Writing",
+      "Ghostwriting",
+      "Developmental Editing",
+      "Acting",
+      "Character Development",
+      "Leadership",
+      "Literary Adaptation"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "@id": "https://jamesfedos.com/#organization",
+      "name": "Fedos Literary & Strategic Writing",
+      "url": "https://jamesfedos.com/"
+    },
+    "sameAs": [
+      "https://www.imdb.com/name/nm7944511/",
+      "https://www.instagram.com/jamespatrickhayes/"
+    ]
+  }
+}
+</script>
 
 <style>
+
+*{
+box-sizing:border-box;
+}
 
 body{
 margin:0;
@@ -23,23 +95,37 @@ padding:20px;
 
 header img{
 width:150px;
+max-width:100%;
+height:auto;
 }
 
 nav{
 background:#1b1b1b;
 padding:15px;
-text-align:center;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px 30px;
 }
 
 nav a{
 color:#d4af37;
 text-decoration:none;
-margin:0 15px;
 font-weight:bold;
 }
 
-nav a:hover{
+nav a:hover,
+nav a[aria-current="page"]{
 color:white;
+}
+
+a{
+color:#d4af37;
+}
+
+a:focus-visible{
+outline:2px solid white;
+outline-offset:5px;
 }
 
 .container{
@@ -53,34 +139,198 @@ display:flex;
 gap:40px;
 align-items:flex-start;
 flex-wrap:wrap;
-margin-bottom:50px;
+margin-bottom:45px;
 }
 
 .profile img{
 width:300px;
+max-width:100%;
+height:auto;
 border-radius:10px;
 }
 
 .bio{
 flex:1;
-min-width:320px;
+min-width:280px;
 }
 
-h1,h2{
+h1,h2,h3{
 color:#d4af37;
+line-height:1.4;
+}
+
+h1{
+font-size:2.6rem;
+margin-top:0;
+margin-bottom:10px;
+}
+
+h2{
+margin-top:0;
+}
+
+.subtitle{
+color:#ccc;
+font-size:1.1rem;
+margin-bottom:25px;
+}
+
+.eyebrow{
+color:#d4af37;
+font-size:0.8rem;
+font-weight:bold;
+letter-spacing:2px;
+text-transform:uppercase;
 }
 
 .card{
 background:#1b1b1b;
 padding:30px;
-margin-top:40px;
+margin-top:35px;
 border-left:4px solid #d4af37;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin:30px 0;
+}
+
+.stat{
+background:#1b1b1b;
+border-top:2px solid #d4af37;
+padding:25px 15px;
+text-align:center;
+}
+
+.stat strong{
+display:block;
+color:#d4af37;
+font-size:2.5rem;
+line-height:1.3;
+}
+
+.stat span{
+color:#ddd;
+}
+
+.quote{
+border-left:3px solid #d4af37;
+padding:10px 25px;
+margin:30px 0;
+font-size:1.4rem;
+font-style:italic;
+color:#d4af37;
+}
+
+.button{
+display:inline-block;
+background:#d4af37;
+color:#111;
+text-decoration:none;
+font-weight:bold;
+padding:12px 24px;
+margin-top:15px;
+border-radius:6px;
+}
+
+.button:hover{
+background:#f5f5f5;
+color:#111;
+}
+
+.button-secondary{
+background:transparent;
+color:#d4af37;
+border:1px solid #d4af37;
+}
+
+.actions{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.publication{
+padding:20px 0;
+border-bottom:1px solid #393939;
+}
+
+.publication:last-child{
+border-bottom:0;
+}
+
+.publication h3{
+margin-top:0;
+margin-bottom:5px;
+}
+
+.cta{
+background:#1b1b1b;
+border:1px solid #d4af37;
+padding:35px;
+margin-top:40px;
+text-align:center;
+}
+
+.cta .actions{
+justify-content:center;
 }
 
 footer{
 text-align:center;
-padding:35px;
-color:#888;
+padding:35px 20px;
+color:#aaa;
+border-top:1px solid #292929;
+}
+
+footer a{
+margin:0 10px;
+}
+
+@media(max-width:700px){
+
+.container{
+padding:35px 20px;
+}
+
+.profile{
+justify-content:center;
+gap:25px;
+}
+
+.bio{
+min-width:0;
+flex-basis:100%;
+}
+
+h1{
+font-size:2rem;
+}
+
+.stats{
+grid-template-columns:1fr;
+gap:12px;
+}
+
+.card,
+.cta{
+padding:22px;
+}
+
+nav{
+gap:10px 18px;
+}
+
+.actions{
+flex-direction:column;
+}
+
+.button{
+text-align:center;
+}
+
 }
 
 </style>
@@ -91,118 +341,557 @@ color:#888;
 
 <header>
 
-<img src="Feos Literary Logo.png" alt="James Fedos">
+<a href="index.html" aria-label="James Fedos homepage">
+
+<img src="Feos Literary Logo.png"
+alt="Fedos Literary &amp; Strategic Writing">
+
+</a>
 
 </header>
 
-<nav>
+<nav aria-label="Main navigation">
 
 <a href="index.html">Home</a>
-<a href="about.html">About</a>
+<a href="about.html" aria-current="page">About</a>
 <a href="books.html">Books</a>
 <a href="projects.html">Projects</a>
-<a href="actor.html">Actor</a>  
+<a href="actor.html">Actor</a>
 <a href="services.html">Services</a>
 <a href="media.html">Media</a>
 <a href="contact.html">Contact</a>
 
 </nav>
 
-<div class="container">
+<main class="container">
 
-<div class="profile">
+<section class="profile">
 
-<img src="James Hayes pose.JPG" alt="James Fedos">
+<img src="James Hayes pose.JPG"
+alt="James Fedos, Filipino-American novelist, actor, and founder"
+title="James Fedos — Novelist, Actor and Founder"
+loading="eager"
+fetchpriority="high">
 
 <div class="bio">
 
+<p class="eyebrow">
+The Author. The Actor. The Founder.
+</p>
+
 <h1>About James Fedos</h1>
 
-<p>
-
-James Fedos is an American thriller author, historical novelist, actor,
-executive ghostwriter, and developmental editor whose work explores
-leadership, history, institutional power, and the consequences that emerge
-when systems begin to fail.
-
+<p class="subtitle">
+Novelist &bull; Actor &bull; Executive Ghostwriter
+&bull; Developmental Editor &bull; Entrepreneur
 </p>
 
 <p>
-
-Drawing upon more than two decades of military service, federal leadership,
-and executive program management supporting the Department of Defense,
-Department of Homeland Security, Department of State, and the United States
-Coast Guard, he brings operational realism and disciplined research to every
-story he writes.
-
+James Fedos is a Filipino-American novelist,
+actor, executive ghostwriter, developmental editor,
+United States Coast Guard veteran, and founder of
+Fedos Literary &amp; Strategic Writing.
 </p>
 
 <p>
-
-His published novels include <em>No Safe Landing</em>,
-<em>Abort Condition</em>, and
-<em>The City That Couldn't Sleep</em>.
-Beyond his published work, James has completed multiple historical epics,
-a seven-novel saga, and additional manuscripts currently seeking
-representation and adaptation.
-
+His work explores leadership, institutional power,
+history, human ambition, and the consequences that
+emerge when individuals are forced to make impossible
+decisions as the systems around them begin to fail.
 </p>
 
-</div>
-
-</div>
-
-<div class="card">
-
-<h2>Professional Foundation</h2>
+<p>
+Drawing upon more than two decades of combined
+military, federal-sector, technical, and program
+management experience, Fedos brings operational
+realism, disciplined research, and a distinctive
+understanding of human behavior to his creative
+and professional writing.
+</p>
 
 <p>
-
-Before becoming a full-time writer, James managed complex acquisition,
-logistics, governance, and operational programs supporting some of the
-federal government's most demanding organizations. That experience continues
-to shape his fiction, creating stories grounded in authentic leadership,
-institutional decision-making, and real-world consequence.
-
+His career bridges literature, entertainment,
+professional communications, and the development
+of original intellectual property.
 </p>
 
 </div>
 
-<div class="card">
+</section>
+
+<section aria-label="Literary accomplishments">
+
+<div class="stats">
+
+<div class="stat">
+<strong>15</strong>
+<span>Completed Novels</span>
+</div>
+
+<div class="stat">
+<strong>3</strong>
+<span>Published Novels</span>
+</div>
+
+<div class="stat">
+<strong>15</strong>
+<span>Novels Listed on Rightscenter</span>
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<p class="eyebrow">Personal Journey</p>
+
+<h2>From Military Service to the Writer's Desk</h2>
+
+<p>
+Born in Las Vegas, Nevada, and raised in Northern
+Virginia, James Fedos followed an unconventional
+path toward literature and entertainment.
+</p>
+
+<p>
+His professional journey included service in the
+United States Coast Guard, where his experiences
+in maritime operations, public service, and
+mission-focused environments helped shape his
+understanding of leadership, responsibility,
+discipline, and human resilience.
+</p>
+
+<p>
+Following his military service, Fedos continued
+his professional career supporting complex
+federal-sector programs involving acquisition,
+logistics, governance, technical operations,
+and program management.
+</p>
+
+<p>
+Those experiences continue to inform his writing,
+particularly his exploration of institutional
+decision-making, moral complexity, accountability,
+and the human consequences of extraordinary events.
+</p>
+
+<p>
+For Fedos, storytelling represents both a creative
+discipline and a means of examining the decisions
+that define individuals, institutions, and societies.
+</p>
+
+</section>
+
+<section class="card">
+
+<p class="eyebrow">Literature &amp; Intellectual Property</p>
+
+<h2>The Literary Career</h2>
+
+<p>
+James Fedos has completed fifteen novels spanning
+historical fiction, contemporary thrillers,
+aviation suspense, speculative fiction,
+and interconnected literary sagas.
+</p>
+
+<p>His published novels include:</p>
+
+<ul>
+
+<li><em>No Safe Landing</em></li>
+
+<li><em>Abort Condition</em></li>
+
+<li><em>The City That Couldn't Sleep</em></li>
+
+</ul>
+
+<p>
+Beyond his published works, his completed literary
+portfolio includes ambitious historical narratives
+and multi-volume properties designed around
+complex characters, extensive research,
+and long-form storytelling.
+</p>
+
+<h3>Selected Literary Properties</h3>
+
+<ul>
+
+<li>
+<strong>Ashes of Sherwood</strong> — An original
+historical narrative examining the origins of
+the Sheriff of Nottingham before the familiar
+Robin Hood legend.
+</li>
+
+<li>
+<strong>The Treasure of Spada</strong> — An
+expansive historical adventure trilogy.
+</li>
+
+<li>
+<strong>The Mad Priest Saga</strong> — A
+seven-novel historical saga centered on
+the life and journey of Abb&eacute; Faria.
+</li>
+
+<li>
+<strong>The Last Mapmaker of Constantinople</strong>
+— A historical novel set against the backdrop
+of Constantinople.
+</li>
+
+</ul>
+
+<p>
+All fifteen completed novels are listed on
+Rightscenter, supporting discovery by publishing,
+literary rights, and entertainment professionals.
+</p>
+
+<p>
+Fedos welcomes inquiries concerning literary
+representation, international publishing,
+rights licensing, and film and television
+adaptation opportunities.
+</p>
+
+<div class="actions">
+
+<a class="button" href="books.html">
+Explore the Literary Catalog
+</a>
+
+<a class="button button-secondary" href="projects.html">
+Explore Adaptation Projects
+</a>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<p class="eyebrow">Film &amp; Entertainment</p>
+
+<h2>Acting and Cinematic Storytelling</h2>
+
+<p>
+In addition to his literary career, James Fedos
+has professional acting experience across film
+and screen productions.
+</p>
+
+<p>
+His acting background provides an additional
+perspective on character development, dialogue,
+emotional authenticity, dramatic structure,
+and the relationship between written narratives
+and visual performance.
+</p>
+
+<p>
+Selected screen credits include
+<em>Johnny Z</em>,
+<em>In-Lawfully Yours</em>,
+and <em>Knight's End</em>.
+</p>
+
+<p>
+The intersection of literature and performance
+remains central to his creative approach,
+particularly in the development of original
+literary properties with potential for
+screen adaptation.
+</p>
+
+<h3>Professional Acting Representation</h3>
+
+<p>
+<strong>Oscar Gonzalez</strong><br>
+OMAC Talent Management<br>
+
+<a href="mailto:oscar@omacmodels.com">
+oscar@omacmodels.com
+</a><br>
+
+<a href="tel:+14844266023">
+484-426-6023
+</a>
+
+</p>
+
+<div class="actions">
+
+<a class="button" href="actor.html">
+View Acting Profile
+</a>
+
+<a class="button button-secondary"
+href="https://www.imdb.com/name/nm7944511/"
+target="_blank"
+rel="noopener noreferrer">
+View IMDb
+</a>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<p class="eyebrow">Published Perspectives</p>
+
+<h2>Media, Interviews &amp; Editorial Publications</h2>
+
+<p>
+James Fedos has contributed to literary and
+entertainment publications and participated in
+media discussions exploring storytelling,
+acting, military service, leadership,
+and the creative process.
+</p>
+
+<div class="publication">
+
+<h3>Raindance Film Festival</h3>
+
+<p>
+<strong>
+What Acting Teaches Novelists About Writing
+Characters for the Screen
+</strong>
+</p>
+
+<p>
+An editorial contribution examining how
+performance and acting experience influence
+literary character development and cinematic
+storytelling.
+</p>
+
+<a href="https://raindance.org/what-acting-teaches-novelists-about-writing-characters-for-the-screen/"
+target="_blank"
+rel="noopener noreferrer">
+Read the published article
+</a>
+
+</div>
+
+<div class="publication">
+
+<h3>Nottingham City of Literature</h3>
+
+<p>
+<strong>
+Writing a Villian: Ashes of Sherwood
+</strong>
+</p>
+
+<p>
+An exploration of the historical and psychological
+origins of the Sheriff of Nottingham, published
+by Nottingham City of Literature, part of the
+UNESCO Creative Cities Network.
+</p>
+
+<a href="https://nottinghamcityofliterature.com/blog/writing-a-villian-ashes-of-sherwood/"
+target="_blank"
+rel="noopener noreferrer">
+Read the published article
+</a>
+
+</div>
+
+<div class="publication">
+
+<h3>Veterans Breakfast Club</h3>
+
+<p>
+<strong>
+James Fedos – Writing and Finding Purpose
+</strong>
+</p>
+
+<p>
+November 2026 interview discussing military
+service, civilian life, leadership, literature,
+and finding renewed purpose through writing.
+</p>
+
+<a href="https://youtu.be/keioMiP0Zfs"
+target="_blank"
+rel="noopener noreferrer">
+Watch the interview
+</a>
+
+</div>
+
+<a class="button" href="media.html">
+Explore Media &amp; Publications
+</a>
+
+</section>
+
+<section class="card">
+
+<p class="eyebrow">Entrepreneurship &amp; Professional Services</p>
+
+<h2>Fedos Literary &amp; Strategic Writing</h2>
+
+<p>
+James Fedos founded Fedos Literary &amp; Strategic
+Writing to bring together original literary
+development, professional writing services,
+and long-term intellectual property opportunities.
+</p>
+
+<p>
+The business operates across two complementary
+areas: the development and commercial exploration
+of original literary properties, and the provision
+of premium strategic writing services.
+</p>
+
+<h3>Strategic Writing</h3>
+
+<p>
+Fedos provides confidential professional writing
+support to executives, entrepreneurs, organizations,
+and private clients seeking authoritative,
+thoughtful, and distinctive written communication.
+</p>
+
+<p>Professional services include:</p>
+
+<ul>
+
+<li>Executive ghostwriting</li>
+
+<li>Leadership and executive communications</li>
+
+<li>Strategic narratives and thought leadership</li>
+
+<li>Developmental editing and manuscript development</li>
+
+<li>Professional articles and editorial writing</li>
+
+<li>Confidential long-term writing partnerships</li>
+
+</ul>
+
+<p>
+Every engagement emphasizes discretion,
+professional integrity, disciplined research,
+and writing tailored to the client's individual
+voice and objectives.
+</p>
+
+<a class="button" href="services.html">
+Explore Strategic Writing Services
+</a>
+
+</section>
+
+<section class="card">
+
+<p class="eyebrow">Creative Philosophy</p>
 
 <h2>Writing Philosophy</h2>
 
 <p>
+Whether developing historical fiction,
+contemporary thrillers, executive manuscripts,
+or strategic communications, James Fedos
+approaches every project with the same objective:
+</p>
 
-Whether writing historical fiction, political thrillers, executive
-manuscripts, or strategic communications, James approaches every project
-with the same objective:
+<blockquote class="quote">
+Create work that endures.
+</blockquote>
 
+<p>
+His stories examine people at moments of profound
+decision, where power, responsibility, loyalty,
+and consequence intersect to reveal character.
 </p>
 
 <p>
-
-<strong>Create work that endures.</strong>
-
+His professional writing follows a complementary
+principle: meaningful communication must possess
+clarity, substance, authenticity, and purpose.
 </p>
 
 <p>
-
-His stories examine people at moments of profound decision, where power,
-responsibility, and consequence intersect to reveal character.
-
+Across literature, entertainment, and strategic
+writing, his work is guided by a commitment
+to craftsmanship and the enduring power
+of the written word.
 </p>
 
-</div>
+</section>
+
+<section class="cta">
+
+<h2>Professional Inquiries &amp; Opportunities</h2>
+
+<p>
+James Fedos welcomes inquiries from literary
+agents, publishers, producers, casting professionals,
+journalists, editors, prospective clients,
+investors, and strategic business partners.
+</p>
+
+<div class="actions">
+
+<a class="button" href="contact.html">
+Contact James Fedos
+</a>
+
+<a class="button button-secondary"
+href="James%20Fedos%20-%20Media%20Kit.pdf"
+target="_blank"
+rel="noopener noreferrer">
+View Official Media Kit
+</a>
 
 </div>
+
+</section>
+
+</main>
 
 <footer>
 
-© 2026 James Fedos
+<p>&copy; 2026 James Fedos. All rights reserved.</p>
+
+<p>Fedos Literary &amp; Strategic Writing</p>
+
+<p><em>Words that endure. Stories that move.</em></p>
+
+<p>
+
+<a href="https://www.imdb.com/name/nm7944511/"
+target="_blank"
+rel="noopener noreferrer">IMDb</a>
+
+<a href="https://www.instagram.com/jamespatrickhayes/"
+target="_blank"
+rel="noopener noreferrer">Instagram</a>
+
+<a href="media.html">Media</a>
+
+<a href="contact.html">Contact</a>
+
+</p>
 
 </footer>
 
 </body>
-
 </html>
