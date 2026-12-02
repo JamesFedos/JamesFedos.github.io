@@ -5,13 +5,85 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Media & Publications | James Fedos</title>
+<title>Media, Interviews & Publications | James Fedos</title>
 
-<meta name="description" content="Media appearances, published articles, press resources, and interview inquiries for James Fedos, Filipino-American novelist, actor, and founder.">
+<meta name="description" content="Official media appearances, podcast interviews, published articles, press resources, and booking inquiries for James Fedos, Filipino-American novelist, actor, Coast Guard veteran, and founder of Fedos Literary & Strategic Writing.">
+
+<meta name="author" content="James Fedos">
+<meta name="robots" content="index, follow">
 
 <link rel="canonical" href="https://jamesfedos.com/media.html">
 
+<meta property="og:type" content="website">
+<meta property="og:title" content="James Fedos | Media, Interviews & Publications">
+<meta property="og:description" content="Explore interviews, published articles, media appearances, and official press resources for novelist and actor James Fedos.">
+<meta property="og:url" content="https://jamesfedos.com/media.html">
+<meta property="og:site_name" content="James Fedos">
+<meta property="og:image" content="https://jamesfedos.com/Feos%20Literary%20Logo.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="James Fedos | Media & Publications">
+<meta name="twitter:description" content="Official interviews, editorial publications, and media resources for James Fedos.">
+<meta name="twitter:image" content="https://jamesfedos.com/Feos%20Literary%20Logo.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "James Fedos - Media, Interviews and Publications",
+  "url": "https://jamesfedos.com/media.html",
+  "description": "Official media appearances, interviews, published articles and press resources for James Fedos.",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "James Fedos",
+    "url": "https://jamesfedos.com",
+    "jobTitle": [
+      "Novelist",
+      "Actor",
+      "Strategic Writer",
+      "Founder"
+    ],
+    "sameAs": [
+      "https://www.imdb.com/name/nm7944511/"
+    ],
+    "subjectOf": [
+      {
+        "@type": "CreativeWork",
+        "name": "James Fedos - Writing and Finding Purpose",
+        "url": "https://www.youtube.com/watch?v=keioMiP0Zfs",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Veterans Breakfast Club"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "What Acting Teaches Novelists About Writing Characters for the Screen",
+        "url": "https://raindance.org/what-acting-teaches-novelists-about-writing-characters-for-the-screen/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Raindance"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "Writing a Villian: Ashes of Sherwood",
+        "url": "https://nottinghamcityofliterature.com/blog/writing-a-villian-ashes-of-sherwood/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Nottingham City of Literature"
+        }
+      }
+    ]
+  }
+}
+</script>
+
 <style>
+
+*{
+box-sizing:border-box;
+}
 
 body{
 margin:0;
@@ -29,22 +101,27 @@ padding:20px;
 
 header img{
 width:150px;
+max-width:100%;
+height:auto;
 }
 
 nav{
 background:#1b1b1b;
 padding:15px;
-text-align:center;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px 30px;
 }
 
 nav a{
 color:#d4af37;
 text-decoration:none;
-margin:0 15px;
 font-weight:bold;
 }
 
-nav a:hover{
+nav a:hover,
+nav a[aria-current="page"]{
 color:white;
 }
 
@@ -54,8 +131,32 @@ margin:auto;
 padding:60px 40px;
 }
 
-h1,h2{
+h1,h2,h3{
 color:#d4af37;
+line-height:1.4;
+}
+
+h1{
+font-size:2.5rem;
+margin-top:0;
+}
+
+h2{
+margin-top:0;
+}
+
+a{
+color:#d4af37;
+}
+
+a:focus-visible{
+outline:2px solid #fff;
+outline-offset:5px;
+}
+
+.intro{
+font-size:1.1rem;
+max-width:900px;
 }
 
 .card{
@@ -63,6 +164,43 @@ background:#1b1b1b;
 padding:30px;
 margin-top:40px;
 border-left:4px solid #d4af37;
+}
+
+.featured{
+border:1px solid #d4af37;
+border-left:4px solid #d4af37;
+}
+
+.eyebrow{
+color:#d4af37;
+font-size:0.8rem;
+letter-spacing:2px;
+text-transform:uppercase;
+font-weight:bold;
+margin-bottom:12px;
+}
+
+.metadata{
+color:#bbb;
+font-size:0.95rem;
+}
+
+.video-container{
+position:relative;
+width:100%;
+aspect-ratio:16/9;
+background:#000;
+margin-top:25px;
+overflow:hidden;
+}
+
+.video-container iframe{
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+border:0;
 }
 
 .button{
@@ -84,7 +222,34 @@ color:#111;
 footer{
 text-align:center;
 padding:35px;
-color:#888;
+color:#aaa;
+border-top:1px solid #292929;
+}
+
+@media(max-width:600px){
+
+.container{
+padding:35px 20px;
+}
+
+h1{
+font-size:2rem;
+}
+
+.card{
+padding:22px;
+margin-top:25px;
+}
+
+nav{
+gap:10px 18px;
+}
+
+.button{
+display:block;
+text-align:center;
+}
+
 }
 
 </style>
@@ -95,12 +260,14 @@ color:#888;
 
 <header>
 
+<a href="index.html" aria-label="James Fedos homepage">
 <img src="Feos Literary Logo.png"
 alt="Fedos Literary & Strategic Writing">
+</a>
 
 </header>
 
-<nav>
+<nav aria-label="Main navigation">
 
 <a href="index.html">Home</a>
 <a href="about.html">About</a>
@@ -108,32 +275,122 @@ alt="Fedos Literary & Strategic Writing">
 <a href="projects.html">Projects</a>
 <a href="actor.html">Actor</a>
 <a href="services.html">Services</a>
-<a href="media.html">Media</a>
+<a href="media.html" aria-current="page">Media</a>
 <a href="contact.html">Contact</a>
 
 </nav>
 
-<div class="container">
+<main class="container">
 
-<h1>Media & Publications</h1>
+<h1>Media, Interviews & Publications</h1>
 
-<p>
-Official media resources, published articles,
-and press information for James Fedos,
-Filipino-American novelist, actor, and founder
-of Fedos Literary & Strategic Writing.
+<p class="intro">
+Official media appearances, interviews, published articles,
+and press resources for James Fedos, Filipino-American
+novelist, actor, United States Coast Guard veteran, and
+founder of Fedos Literary & Strategic Writing.
 </p>
 
-<div class="card">
+<p>
+From military service and leadership to literature,
+historical research, acting, and cinematic storytelling,
+Fedos brings a multidisciplinary perspective to
+conversations across the literary and entertainment industries.
+</p>
+
+<section class="card featured">
+
+<div class="eyebrow">Featured Interview</div>
+
+<h2>Veterans Breakfast Club</h2>
+
+<h3>James Fedos – Writing and Finding Purpose</h3>
+
+<p class="metadata">
+VBC Connects | November 2026
+</p>
+
+<p>
+In this interview with the Veterans Breakfast Club,
+James Fedos discusses his transition from military
+service to civilian life, leadership, storytelling,
+and discovering renewed purpose through writing.
+</p>
+
+<p>
+The conversation explores how his professional
+and personal experiences have influenced his
+literary career and approach to storytelling.
+</p>
+
+<div class="video-container">
+
+<iframe
+src="https://www.youtube-nocookie.com/embed/keioMiP0Zfs"
+title="James Fedos - Writing and Finding Purpose | Veterans Breakfast Club"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<a class="button"
+href="https://youtu.be/keioMiP0Zfs"
+target="_blank"
+rel="noopener noreferrer">
+
+Watch the Interview on YouTube
+
+</a>
+
+</section>
+
+<section class="card">
+
+<div class="eyebrow">Media Appearance</div>
+
+<h2>Veterans Breakfast Club – Coast Guard Livestream</h2>
+
+<p class="metadata">August 2026</p>
+
+<p>
+James Fedos appeared as a featured guest in a
+Veterans Breakfast Club Coast Guard livestream,
+drawing upon his experience as a United States
+Coast Guard veteran.
+</p>
+
+<p>
+His military background continues to inform his
+perspective on leadership, responsibility,
+resilience, and the human dimensions of storytelling.
+</p>
+
+<a class="button"
+href="https://www.youtube.com/@VeteransBreakfastClub"
+target="_blank"
+rel="noopener noreferrer">
+
+Visit Veterans Breakfast Club
+
+</a>
+
+</section>
+
+<section class="card">
+
+<div class="eyebrow">Published Editorial</div>
 
 <h2>Published in Raindance Film Festival</h2>
 
-<p>
-<strong>
+<h3>
 What Acting Teaches Novelists About Writing
 Characters for the Screen
-</strong>
-</p>
+</h3>
+
+<p class="metadata">November 2026</p>
 
 <p>
 Published on the Raindance Film Festival website,
@@ -157,17 +414,15 @@ Read the Raindance Article
 
 </a>
 
-</div>
+</section>
 
-<div class="card">
+<section class="card">
+
+<div class="eyebrow">Published Editorial</div>
 
 <h2>Published in Nottingham City of Literature</h2>
 
-<p>
-<strong>
-Writing a Villian: Ashes of Sherwood
-</strong>
-</p>
+<h3>Writing a Villian: Ashes of Sherwood</h3>
 
 <p>
 <strong>
@@ -192,6 +447,14 @@ the circumstances that shape a villain.
 </p>
 
 <p>
+<em>Ashes of Sherwood</em> is not a retelling of
+Robin Hood. It is an original historical narrative
+exploring the life and transformation of the man
+who becomes the Sheriff of Nottingham, before
+the familiar legend begins.
+</p>
+
+<p>
 The publication introduces Fedos's original
 interpretation of one of England's most
 recognizable literary antagonists to readers
@@ -207,58 +470,133 @@ Read the Nottingham Article
 
 </a>
 
-</div>
+</section>
 
-<div class="card">
+<section class="card">
 
-<h2>Official Media Kit</h2>
+<div class="eyebrow">Professional Press Resources</div>
+
+<h2>Official James Fedos Media Kit</h2>
 
 <p>
-The James Fedos media kit includes biography
-information, published works, projects in
-development, interview topics, professional
-background, photographs, and contact information
-for media inquiries.
+The official media kit provides journalists,
+editors, producers, publicists, and entertainment
+professionals with comprehensive information
+about James Fedos and his creative portfolio.
 </p>
+
+<ul>
+<li>Professional biography and author profile</li>
+<li>Published novels and completed literary properties</li>
+<li>Media appearances and editorial publications</li>
+<li>Acting credentials and professional representation</li>
+<li>Selected interview topics</li>
+<li>Professional photographs and contact information</li>
+</ul>
 
 <a class="button"
 href="James%20Fedos%20-%20Media%20Kit.pdf"
 target="_blank"
 rel="noopener noreferrer">
 
-View Media Kit
+View Official Media Kit (PDF)
 
 </a>
 
-</div>
+</section>
 
-<div class="card">
+<section class="card">
 
-<h2>Media and Interview Inquiries</h2>
+<div class="eyebrow">Media Booking</div>
+
+<h2>Interview Topics & Editorial Opportunities</h2>
 
 <p>
-James Fedos is available for select interviews,
-author features, entertainment and literary
-publications, and discussions about writing,
-acting, character development, historical
-fiction, and contemporary thrillers.
+James Fedos welcomes select editorial interviews,
+author profiles, literary discussions, entertainment
+features, and media appearances.
+</p>
+
+<ul>
+<li>Literature, historical fiction, and contemporary thrillers</li>
+<li>Historical research and cinematic storytelling</li>
+<li>Military service, leadership, and finding purpose</li>
+<li>Acting and character development</li>
+<li>Literary adaptation for film and television</li>
+<li>Building original intellectual property</li>
+<li>Strategic writing and professional storytelling</li>
+<li>Independent publishing and entrepreneurship</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>Media & Publicity Inquiries</h2>
+
+<p>
+For interview requests, editorial features,
+press inquiries, literary discussions, and
+professional media opportunities, please
+contact James Fedos directly.
 </p>
 
 <p>
 <strong>Email:</strong>
-<a href="mailto:James.P.Fedos1138@gmail.com"
-style="color:#d4af37;">
+<a href="mailto:James.P.Fedos1138@gmail.com">
 James.P.Fedos1138@gmail.com
 </a>
 </p>
 
-</div>
+<a class="button"
+href="mailto:James.P.Fedos1138@gmail.com?subject=Media%20and%20Interview%20Inquiry">
 
-</div>
+Submit a Media Inquiry
+
+</a>
+
+</section>
+
+<section class="card">
+
+<h2>Professional Acting Representation</h2>
+
+<p>
+For professional acting inquiries, casting
+opportunities, and talent representation:
+</p>
+
+<p>
+<strong>Oscar Gonzalez</strong><br>
+OMAC Talent Management<br>
+Email:
+<a href="mailto:oscar@omacmodels.com">
+oscar@omacmodels.com
+</a><br>
+Telephone:
+<a href="tel:+14844266023">
+484-426-6023
+</a>
+</p>
+
+<a class="button"
+href="actor.html">
+
+View Acting Profile
+
+</a>
+
+</section>
+
+</main>
 
 <footer>
 
-© 2026 James Fedos
+<p>© 2026 James Fedos. All rights reserved.</p>
+
+<p>Fedos Literary & Strategic Writing</p>
+
+<p><em>Words that endure. Stories that move.</em></p>
 
 </footer>
 
