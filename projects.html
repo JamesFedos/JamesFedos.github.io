@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,9 +6,118 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Projects | James Fedos</title>
+<title>Literary IP & Film and Television Projects | James Fedos</title>
+
+<meta name="description" content="Explore the original literary intellectual property and entertainment development portfolio of James Fedos, including Ashes of Sherwood, The Mad Priest Saga, The Treasure of Spada, and The Last Mapmaker of Constantinople. Publishing, film, television, and international rights inquiries welcome.">
+
+<meta name="author" content="James Fedos">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://jamesfedos.com/projects.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="James Fedos | Literary IP & Entertainment Projects">
+<meta property="og:description" content="Original literary properties, completed historical sagas, and potential film and television adaptation opportunities from James Fedos.">
+<meta property="og:url" content="https://jamesfedos.com/projects.html">
+<meta property="og:site_name" content="James Fedos">
+<meta property="og:image" content="https://jamesfedos.com/Ashes%20of%20Sherwood%20Book%20Cover.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="James Fedos | Literary IP & Entertainment Projects">
+<meta name="twitter:description" content="Explore completed literary properties, historical franchises, and entertainment development opportunities.">
+<meta name="twitter:image" content="https://jamesfedos.com/Ashes%20of%20Sherwood%20Book%20Cover.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://jamesfedos.com/projects.html#webpage",
+  "name": "James Fedos - Literary Intellectual Property and Entertainment Projects",
+  "url": "https://jamesfedos.com/projects.html",
+  "description": "Completed literary properties and future development projects by novelist James Fedos.",
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "Selected Completed Literary Properties",
+    "numberOfItems": 4,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Book",
+          "@id": "https://jamesfedos.com/projects.html#ashes-of-sherwood",
+          "name": "Ashes of Sherwood",
+          "author": {
+            "@id": "https://jamesfedos.com/#person"
+          },
+          "genre": "Historical Thriller",
+          "image": "https://jamesfedos.com/Ashes%20of%20Sherwood%20Book%20Cover.png",
+          "description": "An original historical novel exploring the origins of the Sheriff of Nottingham before the emergence of Robin Hood.",
+          "creativeWorkStatus": "Completed manuscript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Book",
+          "@id": "https://jamesfedos.com/projects.html#last-mapmaker",
+          "name": "The Last Mapmaker of Constantinople",
+          "author": {
+            "@id": "https://jamesfedos.com/#person"
+          },
+          "genre": "Historical Thriller",
+          "image": "https://jamesfedos.com/The%20Last%20Mapmaker%20of%20Constantinople%20Cover.png",
+          "description": "A historical thriller centered on cartography, diplomacy, espionage, and the final days of Constantinople.",
+          "creativeWorkStatus": "Completed manuscript"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "BookSeries",
+          "@id": "https://jamesfedos.com/projects.html#mad-priest",
+          "name": "The Mad Priest Saga",
+          "author": {
+            "@id": "https://jamesfedos.com/#person"
+          },
+          "image": "https://jamesfedos.com/Mad%20Priest%20Saga%20Master%20Cover.png",
+          "genre": "Historical Fiction",
+          "description": "Seven completed historical novels chronicling the ideological formation, imprisonment, resistance, and transformation of Abbe Faria.",
+          "creativeWorkStatus": "Seven completed novels"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "BookSeries",
+          "@id": "https://jamesfedos.com/projects.html#treasure-of-spada",
+          "name": "The Treasure of Spada",
+          "author": {
+            "@id": "https://jamesfedos.com/#person"
+          },
+          "image": "https://jamesfedos.com/Treasure%20of%20Spada%20Master%20Cover.png",
+          "genre": "Historical Adventure",
+          "description": "A completed three-volume historical epic tracing the generational history behind the fortune associated with The Count of Monte Cristo.",
+          "creativeWorkStatus": "Three completed novels"
+        }
+      }
+    ]
+  }
+}
+</script>
 
 <style>
+
+*{
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
 
 body{
 margin:0;
@@ -25,23 +135,37 @@ padding:20px;
 
 header img{
 width:150px;
+max-width:100%;
+height:auto;
 }
 
 nav{
 background:#1b1b1b;
 padding:15px;
-text-align:center;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px 30px;
 }
 
 nav a{
 color:#d4af37;
 text-decoration:none;
-margin:0 15px;
 font-weight:bold;
 }
 
-nav a:hover{
+nav a:hover,
+nav a[aria-current="page"]{
 color:white;
+}
+
+a{
+color:#d4af37;
+}
+
+a:focus-visible{
+outline:2px solid white;
+outline-offset:5px;
 }
 
 .container{
@@ -50,49 +174,115 @@ margin:auto;
 padding:60px 40px;
 }
 
-h1{
+h1,h2,h3{
 color:#d4af37;
-font-size:3em;
+line-height:1.4;
+}
+
+h1{
+font-size:2.8rem;
+margin-top:0;
 margin-bottom:20px;
 }
 
 .intro{
-font-size:1.15em;
+font-size:1.15rem;
 max-width:950px;
-margin-bottom:60px;
+}
+
+.eyebrow{
+color:#d4af37;
+font-size:.8rem;
+font-weight:bold;
+letter-spacing:2px;
+text-transform:uppercase;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin:35px 0;
+}
+
+.stat{
+background:#1b1b1b;
+border-top:2px solid #d4af37;
+padding:25px 15px;
+text-align:center;
+}
+
+.stat strong{
+display:block;
+color:#d4af37;
+font-size:2.5rem;
+line-height:1.3;
+}
+
+.stat span{
+color:#ddd;
 }
 
 .section-title{
 color:#d4af37;
-border-bottom:2px solid #333;
-padding-bottom:10px;
-margin-top:60px;
-margin-bottom:40px;
+font-size:2rem;
+border-bottom:1px solid #444;
+padding-bottom:15px;
+margin-top:65px;
+margin-bottom:30px;
 }
 
 .project{
 display:flex;
-gap:40px;
+gap:35px;
 align-items:flex-start;
 background:#1b1b1b;
 padding:30px;
-margin-bottom:45px;
+margin-bottom:35px;
+border-left:4px solid #d4af37;
+}
+
+.project.featured{
+border:1px solid #d4af37;
 border-left:4px solid #d4af37;
 }
 
 .project img{
 width:260px;
+max-width:100%;
+height:auto;
 border-radius:8px;
 }
 
 .project-info{
 flex:1;
+min-width:0;
 }
 
 .project-info h2{
-color:#d4af37;
 margin-top:0;
-font-size:2em;
+font-size:1.9rem;
+}
+
+.project-info h3{
+margin-top:25px;
+}
+
+.tagline{
+font-size:1.15rem;
+font-style:italic;
+color:#ddd;
+}
+
+.details{
+margin:25px 0;
+padding:18px 20px;
+background:#141414;
+border-left:2px solid #555;
+}
+
+.details p{
+margin:6px 0;
 }
 
 .status{
@@ -103,47 +293,188 @@ padding:8px 15px;
 border-radius:5px;
 font-weight:bold;
 margin-top:15px;
+font-size:.9rem;
 }
 
-.future{
+.actions{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin-top:20px;
+}
+
+.button{
+display:inline-block;
+background:#d4af37;
+color:#111;
+padding:12px 22px;
+text-decoration:none;
+font-weight:bold;
+border-radius:6px;
+}
+
+.button:hover{
+background:#f5f5f5;
+color:#111;
+}
+
+.button.secondary{
+background:transparent;
+color:#d4af37;
+border:1px solid #d4af37;
+}
+
+.button.secondary:hover{
+background:#f5f5f5;
+color:#111;
+}
+
+.card{
 background:#1b1b1b;
 padding:30px;
+margin-top:30px;
 border-left:4px solid #d4af37;
 }
 
-.future ul{
-line-height:2;
+.card h3{
+margin-top:0;
+}
+
+.opportunity-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+margin-top:30px;
+}
+
+.opportunity{
+background:#1b1b1b;
+border-top:2px solid #d4af37;
+padding:25px;
+}
+
+.opportunity h3{
+margin-top:0;
+}
+
+.future-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+margin-top:25px;
+}
+
+.future-project{
+background:#1b1b1b;
+border-left:3px solid #555;
+padding:25px;
+}
+
+.future-project h3{
+margin-top:0;
+margin-bottom:10px;
+}
+
+.future-project p{
+margin:0;
+color:#ccc;
+}
+
+.note{
+color:#bbb;
+font-size:.95rem;
+}
+
+.cta{
+background:#1b1b1b;
+border:1px solid #d4af37;
+padding:40px;
+margin-top:50px;
+text-align:center;
+}
+
+.cta .actions{
+justify-content:center;
 }
 
 footer{
 text-align:center;
-padding:35px;
-color:#888;
+padding:35px 20px;
+color:#aaa;
+border-top:1px solid #292929;
+}
+
+footer a{
+margin:0 10px;
 }
 
 @media(max-width:800px){
 
-nav a{
-display:inline-block;
-margin:6px 10px;
+.container{
+padding:35px 20px;
 }
 
-.container{
-padding:40px 20px;
+h1{
+font-size:2.1rem;
+}
+
+.section-title{
+font-size:1.65rem;
+margin-top:45px;
+}
+
+.stats,
+.opportunity-grid,
+.future-grid{
+grid-template-columns:1fr;
+gap:15px;
 }
 
 .project{
-display:block;
+flex-direction:column;
+align-items:center;
+padding:22px;
+gap:25px;
 }
 
 .project img{
 width:100%;
-max-width:300px;
-margin-bottom:25px;
+max-width:280px;
 }
 
-h1{
-font-size:2.3em;
+.project-info{
+width:100%;
+}
+
+.project-info h2{
+font-size:1.6rem;
+}
+
+.card,
+.cta,
+.opportunity,
+.future-project{
+padding:22px;
+}
+
+.actions{
+flex-direction:column;
+}
+
+.button{
+text-align:center;
+}
+
+nav{
+gap:10px 18px;
+}
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+html{
+scroll-behavior:auto;
 }
 
 }
@@ -156,146 +487,875 @@ font-size:2.3em;
 
 <header>
 
-<img src="Feos Literary Logo.png" alt="Fedos Literary and Strategic Writing">
+<a href="index.html" aria-label="James Fedos homepage">
+
+<img src="Feos Literary Logo.png"
+alt="Fedos Literary &amp; Strategic Writing">
+
+</a>
 
 </header>
 
-<nav>
+<nav aria-label="Main navigation">
 
 <a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="books.html">Books</a>
-<a href="projects.html">Projects</a>
-<a href="actor.html">Actor</a>  
+<a href="projects.html" aria-current="page">Projects</a>
+<a href="actor.html">Actor</a>
 <a href="services.html">Services</a>
 <a href="media.html">Media</a>
 <a href="contact.html">Contact</a>
 
 </nav>
 
-<div class="container">
+<main class="container">
 
-<h1>Current Writing Projects</h1>
+<section>
 
-<p class="intro">
-
-Beyond my published novels, I maintain an active slate of completed manuscripts, completed historical series, television development, and future works. These projects represent years of research, long-form planning, and disciplined execution.
-
+<p class="eyebrow">
+Original Literary IP &bull; Publishing &bull; Entertainment
 </p>
 
-<h2 class="section-title">Completed Manuscripts</h2>
+<h1>Literary Intellectual Property &amp; Entertainment Projects</h1>
 
-<div class="project">
+<p class="intro">
+Fedos Literary &amp; Strategic Writing maintains
+a portfolio of original literary properties
+created by novelist and actor James Fedos,
+encompassing completed standalone novels,
+historical epics, interconnected literary sagas,
+screen adaptation concepts, and future
+development projects.
+</p>
 
-<img src="The Last Mapmaker of Constantinople Cover.png" alt="The Last Mapmaker of Constantinople">
+<p>
+These properties represent years of research,
+long-form planning, character development,
+and disciplined execution, providing a foundation
+for potential opportunities across publishing,
+film, television, international rights,
+and entertainment licensing.
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<strong>15</strong>
+<span>Completed Novels</span>
+</div>
+
+<div class="stat">
+<strong>3</strong>
+<span>Published Novels</span>
+</div>
+
+<div class="stat">
+<strong>15</strong>
+<span>Novels Listed on Rightscenter</span>
+</div>
+
+</div>
+
+<div class="actions">
+
+<a class="button" href="#ashes-of-sherwood">
+Flagship Literary Property
+</a>
+
+<a class="button secondary" href="#completed-series">
+Completed Literary Series
+</a>
+
+<a class="button secondary" href="#industry-inquiries">
+Industry &amp; Rights Inquiries
+</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Flagship Literary &amp; Screen Adaptation Property
+</h2>
+
+<article class="project featured" id="ashes-of-sherwood">
+
+<img src="Ashes of Sherwood Book Cover.png"
+alt="Ashes of Sherwood novel cover by James Fedos"
+loading="lazy">
 
 <div class="project-info">
+
+<p class="eyebrow">
+Historical Thriller &bull; Television Adaptation Concept
+</p>
+
+<h2>Ashes of Sherwood</h2>
+
+<p class="tagline">
+Not all legends are born. Some are forged in ashes.
+</p>
+
+<p>
+<strong>
+Before Robin Hood. Before the familiar legend.
+There was Kaelen.
+</strong>
+</p>
+
+<p>
+<em>Ashes of Sherwood</em> is an original historical
+thriller exploring the origins and political rise
+of the man who will become the Sheriff of Nottingham.
+</p>
+
+<p>
+The narrative examines the transformation of
+Kaelen through the forces of power, loyalty,
+political ambition, institutional responsibility,
+and personal consequence.
+</p>
+
+<p>
+This is not a Robin Hood story or a retelling
+of the familiar legend. The emergence of
+Robin of Locksley belongs to a later chapter
+of history and legend, after the events
+explored in <em>Ashes of Sherwood</em>.
+</p>
+
+<p>
+The property instead places the Sheriff at the
+center of his own narrative, examining the man
+before the antagonist and the circumstances
+that ultimately define him.
+</p>
+
+<div class="details">
+
+<p>
+<strong>Format:</strong> Standalone historical novel
+</p>
+
+<p>
+<strong>Manuscript:</strong> Approximately 97,000 words
+</p>
+
+<p>
+<strong>Genre:</strong> Historical thriller and political drama
+</p>
+
+<p>
+<strong>Screen Development:</strong>
+Television adaptation concept
+</p>
+
+<p>
+<strong>Industry Inquiries:</strong>
+Literary representation, publishing,
+film and television adaptation
+</p>
+
+</div>
+
+<h3>International Editorial Publication</h3>
+
+<p>
+James Fedos's article exploring the creative
+foundations of <em>Ashes of Sherwood</em> was
+published by Nottingham City of Literature,
+part of the UNESCO Creative Cities Network.
+</p>
+
+<p>
+The article examines the psychology and
+origins of the Sheriff of Nottingham,
+introducing Fedos's original literary
+interpretation through Nottingham's own
+literary organization.
+</p>
+
+<div class="status">
+Completed Novel
+</div>
+
+<div class="actions">
+
+<a class="button"
+href="https://nottinghamcityofliterature.com/blog/writing-a-villian-ashes-of-sherwood/"
+target="_blank"
+rel="noopener noreferrer">
+Read the Nottingham Article
+</a>
+
+<a class="button secondary"
+href="mailto:James.P.Fedos1138@gmail.com?subject=Ashes%20of%20Sherwood%20-%20Adaptation%20Inquiry">
+Request Project Information
+</a>
+
+</div>
+
+</div>
+
+</article>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Completed Standalone Manuscripts
+</h2>
+
+<article class="project" id="last-mapmaker">
+
+<img src="The Last Mapmaker of Constantinople Cover.png"
+alt="The Last Mapmaker of Constantinople by James Fedos"
+loading="lazy">
+
+<div class="project-info">
+
+<p class="eyebrow">
+Historical Thriller &bull; Espionage &bull; Empire
+</p>
 
 <h2>The Last Mapmaker of Constantinople</h2>
 
 <p>
-
-A historical thriller centered on cartography, diplomacy, espionage, and the violent transition of empire as Constantinople approaches its final days.
-
+A historical thriller centered on cartography,
+diplomacy, espionage, and the violent transition
+of empire as Constantinople approaches
+its final days.
 </p>
-
-<div class="status">Completed Novel • Seeking Representation</div>
-
-</div>
-
-</div>
-
-<div class="project">
-
-<img src="Ashes of Sherwood Book Cover.png" alt="Ashes of Sherwood">
-
-<div class="project-info">
-
-<h2>Ashes of Sherwood</h2>
 
 <p>
-
-A dark historical thriller exploring the origin and political rise of the Sheriff of Nottingham long before Robin Hood becomes legend.
-
+Set against a pivotal historical transformation,
+the novel explores the intersection of knowledge,
+political power, survival, and the consequences
+of human decisions during the collapse of
+an established world.
 </p>
 
-<div class="status">Completed Novel • Television Adaptation in Development</div>
+<div class="details">
+
+<p>
+<strong>Format:</strong> Standalone novel
+</p>
+
+<p>
+<strong>Genre:</strong> Historical thriller
+</p>
+
+<p>
+<strong>Industry Inquiries:</strong>
+Literary representation, publishing,
+international rights, and potential adaptation
+</p>
+
+</div>
+
+<div class="status">
+Completed Novel &bull; Seeking Representation
+</div>
+
+<div class="actions">
+
+<a class="button"
+href="mailto:James.P.Fedos1138@gmail.com?subject=The%20Last%20Mapmaker%20of%20Constantinople%20-%20Professional%20Inquiry">
+Request Project Information
+</a>
 
 </div>
 
 </div>
 
-<h2 class="section-title">Completed Series</h2>
+</article>
 
-<div class="project">
+</section>
 
-<img src="Mad Priest Saga Master Cover.png" alt="The Mad Priest Saga">
+<section id="completed-series">
+
+<h2 class="section-title">
+Completed Multi-Volume Literary Properties
+</h2>
+
+<p>
+The completed series within the Fedos literary
+portfolio offer interconnected narratives,
+long-form character development, and potential
+opportunities for multi-volume publishing
+and serialized screen adaptation.
+</p>
+
+<article class="project" id="mad-priest">
+
+<img src="Mad Priest Saga Master Cover.png"
+alt="The Mad Priest Saga master cover by James Fedos"
+loading="lazy">
 
 <div class="project-info">
+
+<p class="eyebrow">
+Seven-Novel Historical Saga
+</p>
 
 <h2>The Mad Priest Saga</h2>
 
 <p>
-
-Seven completed historical novels chronicling the ideological formation, imprisonment, resistance, and transformation of Abbé Faria before the events of <em>The Count of Monte Cristo</em>.
-
+Seven completed historical novels chronicling
+the ideological formation, imprisonment,
+resistance, and transformation of Abb&eacute; Faria
+before the events of
+<em>The Count of Monte Cristo</em>.
 </p>
 
-<div class="status">Seven Completed Novels</div>
+<p>
+The saga places Faria at the center of his own
+extended historical narrative, examining the
+experiences, convictions, and circumstances
+that shape his transformation.
+</p>
+
+<p>
+Its multi-volume structure provides an extensive
+foundation for long-form literary storytelling
+and potential serialized entertainment development.
+</p>
+
+<div class="details">
+
+<p>
+<strong>Format:</strong> Seven-novel historical saga
+</p>
+
+<p>
+<strong>Manuscripts:</strong> All seven novels completed
+</p>
+
+<p>
+<strong>Literary Connection:</strong>
+The world preceding
+<em>The Count of Monte Cristo</em>
+</p>
+
+<p>
+<strong>Potential Formats:</strong>
+Multi-volume publishing, international editions,
+serialized film or television adaptation
+</p>
+
+</div>
+
+<div class="status">
+Seven Completed Novels
+</div>
+
+<div class="actions">
+
+<a class="button"
+href="mailto:James.P.Fedos1138@gmail.com?subject=The%20Mad%20Priest%20Saga%20-%20Rights%20and%20Adaptation%20Inquiry">
+Request Series Information
+</a>
 
 </div>
 
 </div>
 
-<div class="project">
+</article>
 
-<img src="Treasure of Spada Master Cover.png" alt="The Treasure of Spada">
+<article class="project" id="treasure-of-spada">
+
+<img src="Treasure of Spada Master Cover.png"
+alt="The Treasure of Spada trilogy master cover by James Fedos"
+loading="lazy">
 
 <div class="project-info">
+
+<p class="eyebrow">
+Three-Volume Historical Epic
+</p>
 
 <h2>The Treasure of Spada</h2>
 
 <p>
-
-A completed three-volume historical epic spanning approximately 1,900 pages and tracing the generational history behind the fortune that reshapes the world of <em>The Count of Monte Cristo</em>.
-
+A completed three-volume historical epic
+spanning approximately 1,900 pages and
+tracing the generational history behind
+the fortune that reshapes the world of
+<em>The Count of Monte Cristo</em>.
 </p>
 
-<div class="status">Three Completed Novels</div>
+<p>
+The trilogy expands upon the historical
+and narrative possibilities surrounding
+the Spada fortune, exploring the people,
+ambitions, conflicts, and circumstances
+behind its legacy.
+</p>
+
+<p>
+Its generational scope and completed
+three-volume structure provide a foundation
+for international publishing and potential
+long-form screen adaptation.
+</p>
+
+<div class="details">
+
+<p>
+<strong>Format:</strong> Historical adventure trilogy
+</p>
+
+<p>
+<strong>Manuscripts:</strong> Three completed novels
+</p>
+
+<p>
+<strong>Scope:</strong> Approximately 1,900 pages
+</p>
+
+<p>
+<strong>Potential Formats:</strong>
+Multi-volume publishing, international editions,
+film and serialized television adaptation
+</p>
+
+</div>
+
+<div class="status">
+Three Completed Novels
+</div>
+
+<div class="actions">
+
+<a class="button"
+href="mailto:James.P.Fedos1138@gmail.com?subject=The%20Treasure%20of%20Spada%20-%20Rights%20and%20Adaptation%20Inquiry">
+Request Trilogy Information
+</a>
 
 </div>
 
 </div>
 
-<h2 class="section-title">Future Development Slate</h2>
+</article>
 
-<div class="future">
+</section>
+
+<section>
+
+<h2 class="section-title">
+Published Literary Properties
+</h2>
+
+<div class="card">
+
+<h3>Commercially Published Novels</h3>
+
+<p>
+The completed literary portfolio also includes
+three commercially published novels spanning
+military aviation suspense, political and
+military thrillers, and speculative fiction.
+</p>
 
 <ul>
 
-<li><strong>The Shield and the Black Flag</strong> — Maritime historical thriller</li>
+<li><strong>No Safe Landing</strong></li>
 
-<li><strong>Blades of France</strong> — Five-volume historical epic</li>
+<li><strong>Abort Condition</strong></li>
 
-<li><strong>Wolf of Stirling</strong> — Historical epic centered on William Wallace</li>
-
-<li><strong>Fault Lines</strong> — Political and societal-collapse thriller</li>
-
-<li><strong>The Line That Would Not Move</strong> — Korean War historical project</li>
-
-<li><strong>The Quiet Doctrine</strong> — Cold War historical project</li>
-
-<li><strong>Captain Ferret's Adventures</strong> — Young-adult adventure series</li>
+<li><strong>The City That Couldn't Sleep</strong></li>
 
 </ul>
 
+<p>
+Professional inquiries concerning these titles,
+including potential adaptation and additional
+publishing opportunities, are welcome.
+Specific rights availability may be discussed
+on a title-by-title basis.
+</p>
+
+<div class="actions">
+
+<a class="button" href="books.html">
+Explore Published Novels
+</a>
+
+<a class="button secondary"
+href="mailto:James.P.Fedos1138@gmail.com?subject=Published%20Literary%20Properties%20-%20Rights%20Inquiry">
+Published Property Inquiries
+</a>
+
 </div>
 
 </div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Future Development Slate
+</h2>
+
+<p>
+Beyond the completed fifteen-novel portfolio,
+James Fedos maintains a future development slate
+spanning historical fiction, contemporary
+thrillers, maritime adventure, military history,
+and young-adult storytelling.
+</p>
+
+<div class="future-grid">
+
+<article class="future-project">
+
+<h3>The Shield and the Black Flag</h3>
+
+<p>Maritime historical thriller</p>
+
+</article>
+
+<article class="future-project">
+
+<h3>Blades of France</h3>
+
+<p>Planned five-volume historical epic</p>
+
+</article>
+
+<article class="future-project">
+
+<h3>Wolf of Stirling</h3>
+
+<p>Historical epic centered on William Wallace</p>
+
+</article>
+
+<article class="future-project">
+
+<h3>Fault Lines</h3>
+
+<p>Political and societal-collapse thriller</p>
+
+</article>
+
+<article class="future-project">
+
+<h3>The Line That Would Not Move</h3>
+
+<p>Korean War historical project</p>
+
+</article>
+
+<article class="future-project">
+
+<h3>The Quiet Doctrine</h3>
+
+<p>Cold War historical project</p>
+
+</article>
+
+<article class="future-project">
+
+<h3>Captain Ferret's Adventures</h3>
+
+<p>Young-adult adventure series</p>
+
+</article>
+
+</div>
+
+<p class="note">
+Future development titles represent planned
+creative projects and are separate from
+the fifteen completed novels.
+</p>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+International Literary Rights
+</h2>
+
+<div class="card">
+
+<p class="eyebrow">
+Rightscenter Literary Portfolio
+</p>
+
+<h3>Fifteen Completed Novels Listed on Rightscenter</h3>
+
+<p>
+All fifteen completed novels by James Fedos
+are listed on Rightscenter, supporting
+discovery by publishing and literary rights
+professionals.
+</p>
+
+<p>
+Fedos Literary &amp; Strategic Writing welcomes
+professional discussions concerning domestic
+and international publishing, literary
+representation, translation rights,
+entertainment adaptation, and licensing.
+</p>
+
+<p>
+Manuscript information, project summaries,
+and additional professional materials
+are available upon request.
+</p>
+
+<div class="actions">
+
+<a class="button"
+href="mailto:James.P.Fedos1138@gmail.com?subject=International%20Literary%20Rights%20Inquiry">
+International Rights Inquiry
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="industry-inquiries">
+
+<h2 class="section-title">
+Entertainment &amp; Commercial Opportunities
+</h2>
+
+<p>
+Fedos Literary &amp; Strategic Writing welcomes
+discussions with established industry
+professionals and prospective strategic
+partners interested in the development,
+representation, publication, and commercial
+exploration of original literary properties.
+</p>
+
+<div class="opportunity-grid">
+
+<article class="opportunity">
+
+<h3>Film &amp; Television</h3>
+
+<p>
+Potential feature-film adaptations,
+limited series, serialized television,
+historical drama, and long-form
+entertainment development.
+</p>
+
+<p>
+Inquiries from producers, studios,
+production companies, development executives,
+and entertainment representatives are welcome.
+</p>
+
+</article>
+
+<article class="opportunity">
+
+<h3>Literary Representation &amp; Publishing</h3>
+
+<p>
+Domestic and international publishing
+opportunities for completed standalone
+manuscripts and multi-volume literary properties.
+</p>
+
+<p>
+Inquiries from literary agents,
+publishers, editors, and rights
+professionals are welcome.
+</p>
+
+</article>
+
+<article class="opportunity">
+
+<h3>International Rights &amp; Licensing</h3>
+
+<p>
+Potential foreign-language editions,
+translation rights, audiobook opportunities,
+additional publishing formats, and
+property-specific licensing arrangements.
+</p>
+
+</article>
+
+<article class="opportunity">
+
+<h3>Strategic Business Partnerships</h3>
+
+<p>
+Professional discussions with prospective
+investors, entertainment partners,
+and organizations interested in the
+long-term development of literary
+and entertainment intellectual property.
+</p>
+
+<p>
+Additional business materials may be
+provided privately following an
+appropriate introductory discussion.
+</p>
+
+</article>
+
+</div>
+
+<p class="note">
+Specific rights availability, commercial terms,
+and development arrangements are subject to
+individual discussion. No production,
+distribution, licensing, or investment
+agreement is implied by these listings.
+</p>
+
+</section>
+
+<section>
+
+<h2 class="section-title">
+Literature, Performance &amp; Cinematic Storytelling
+</h2>
+
+<div class="card">
+
+<p class="eyebrow">
+Published Editorial | Raindance Film Festival
+</p>
+
+<h3>
+What Acting Teaches Novelists About Writing
+Characters for the Screen
+</h3>
+
+<p>
+James Fedos's professional experience as both
+a novelist and actor informs his approach
+to character development, dramatic structure,
+dialogue, and cinematic storytelling.
+</p>
+
+<p>
+His published contribution to Raindance
+examines the relationship between literary
+character development and performance,
+providing insight into his creative
+approach to writing for potential
+screen adaptation.
+</p>
+
+<div class="actions">
+
+<a class="button"
+href="https://raindance.org/what-acting-teaches-novelists-about-writing-characters-for-the-screen/"
+target="_blank"
+rel="noopener noreferrer">
+Read the Raindance Article
+</a>
+
+<a class="button secondary" href="actor.html">
+View Professional Acting Profile
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<p class="eyebrow">
+Professional Industry Inquiries
+</p>
+
+<h2>
+Original Stories. Completed Properties. New Opportunities.
+</h2>
+
+<p>
+For manuscript requests, literary representation,
+publishing opportunities, adaptation discussions,
+international rights, strategic partnerships,
+and professional business inquiries,
+please contact James Fedos directly.
+</p>
+
+<p>
+
+<strong>James Fedos</strong><br>
+
+Founder<br>
+
+Fedos Literary &amp; Strategic Writing
+
+</p>
+
+<p>
+
+<a href="mailto:James.P.Fedos1138@gmail.com">
+James.P.Fedos1138@gmail.com
+</a>
+
+</p>
+
+<div class="actions">
+
+<a class="button"
+href="mailto:James.P.Fedos1138@gmail.com?subject=Literary%20IP%20and%20Entertainment%20Development%20Inquiry">
+Submit an Industry Inquiry
+</a>
+
+<a class="button secondary"
+href="James%20Fedos%20-%20Media%20Kit.pdf"
+target="_blank"
+rel="noopener noreferrer">
+View Official Media Kit
+</a>
+
+<a class="button secondary" href="contact.html">
+Professional Contact
+</a>
+
+</div>
+
+</section>
+
+</main>
 
 <footer>
 
-© 2026 James Fedos
+<p>&copy; 2026 James Fedos. All rights reserved.</p>
+
+<p>Fedos Literary &amp; Strategic Writing</p>
+
+<p><em>Words that endure. Stories that move.</em></p>
+
+<p>
+
+<a href="books.html">Books</a>
+
+<a href="actor.html">Actor</a>
+
+<a href="media.html">Media</a>
+
+<a href="contact.html">Contact</a>
+
+</p>
 
 </footer>
 
