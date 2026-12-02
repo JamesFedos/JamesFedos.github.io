@@ -5,40 +5,55 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Books by James Fedos | Published Novels</title>
+<title>Books & Literary Portfolio | James Fedos | Novelist</title>
 
-<meta name="description" content="Explore the published novels of James Fedos, Filipino-American novelist and actor. Discover Abort Condition, No Safe Landing, and The City That Couldn't Sleep.">
+<meta name="description" content="Explore the literary portfolio of James Fedos, Filipino-American novelist and actor. Fifteen completed novels, three published books, historical fiction, thrillers, literary rights, and screen adaptation opportunities.">
+
+<meta name="author" content="James Fedos">
+<meta name="robots" content="index, follow">
 
 <link rel="canonical" href="https://jamesfedos.com/books.html">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Published Novels by James Fedos">
-<meta property="og:description" content="Explore three published thrillers by novelist James Fedos.">
+<meta property="og:title" content="Books & Literary Portfolio | James Fedos">
+<meta property="og:description" content="Fifteen completed novels. Three published books. Explore the original literary properties of novelist James Fedos.">
 <meta property="og:url" content="https://jamesfedos.com/books.html">
+<meta property="og:site_name" content="James Fedos">
+<meta property="og:image" content="https://jamesfedos.com/Abort%20Condition.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Books by James Fedos">
+<meta name="twitter:description" content="Published novels, historical epics, thrillers, and original literary properties.">
+<meta name="twitter:image" content="https://jamesfedos.com/Abort%20Condition.jpg">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "@id": "https://jamesfedos.com/books.html#webpage",
-  "name": "Published Novels by James Fedos",
+  "name": "Books and Literary Portfolio by James Fedos",
   "url": "https://jamesfedos.com/books.html",
+  "description": "Published novels and selected completed literary properties by James Fedos.",
   "mainEntity": {
     "@type": "ItemList",
-    "name": "Published Novels",
+    "name": "Published Novels by James Fedos",
+    "numberOfItems": 3,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
         "item": {
           "@type": "Book",
+          "@id": "https://jamesfedos.com/books.html#no-safe-landing",
           "name": "No Safe Landing",
           "isbn": "9798233014758",
+          "inLanguage": "en",
+          "genre": "Military Aviation Thriller",
           "author": {
             "@id": "https://jamesfedos.com/#person"
           },
           "image": "https://jamesfedos.com/No%20safe%20landing%20book%20cover%20design.jpeg",
-          "url": "https://jamesfedos.com/books.html",
+          "url": "https://jamesfedos.com/books.html#no-safe-landing",
           "description": "A military aviation thriller where every decision carries consequences and every mistake compounds into catastrophe."
         }
       },
@@ -47,13 +62,16 @@
         "position": 2,
         "item": {
           "@type": "Book",
+          "@id": "https://jamesfedos.com/books.html#abort-condition",
           "name": "Abort Condition",
           "isbn": "9798233232466",
+          "inLanguage": "en",
+          "genre": "Political and Military Thriller",
           "author": {
             "@id": "https://jamesfedos.com/#person"
           },
           "image": "https://jamesfedos.com/Abort%20Condition.jpg",
-          "url": "https://jamesfedos.com/books.html",
+          "url": "https://jamesfedos.com/books.html#abort-condition",
           "description": "A political and military thriller exploring national security, institutional failure, and the cost of impossible decisions."
         }
       },
@@ -62,13 +80,16 @@
         "position": 3,
         "item": {
           "@type": "Book",
+          "@id": "https://jamesfedos.com/books.html#the-city-that-couldnt-sleep",
           "name": "The City That Couldn't Sleep",
           "isbn": "9798233039706",
+          "inLanguage": "en",
+          "genre": "Speculative Thriller",
           "author": {
             "@id": "https://jamesfedos.com/#person"
           },
           "image": "https://jamesfedos.com/The%20City%20That%20Couldn't%20Sleep.jpg",
-          "url": "https://jamesfedos.com/books.html",
+          "url": "https://jamesfedos.com/books.html#the-city-that-couldnt-sleep",
           "description": "A speculative thriller examining technology, influence, and the systems quietly shaping modern society."
         }
       }
@@ -78,79 +99,352 @@
 </script>
 
 <style>
+
+*{
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
 body{
-    margin:0;
-    background:#111;
-    color:#f5f5f5;
-    font-family:Georgia,serif;
-    line-height:1.7;
+margin:0;
+background:#111;
+color:#f5f5f5;
+font-family:Georgia,serif;
+line-height:1.8;
 }
 
 header{
-    background:#000;
-    text-align:center;
-    padding:30px;
+background:#000;
+text-align:center;
+padding:20px;
 }
 
 header img{
-    width:180px;
+width:150px;
+max-width:100%;
+height:auto;
 }
 
 nav{
-    background:#1b1b1b;
-    text-align:center;
-    padding:15px;
+background:#1b1b1b;
+padding:15px;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px 30px;
 }
 
 nav a{
-    color:#d4af37;
-    text-decoration:none;
-    margin:0 15px;
-    font-weight:bold;
+color:#d4af37;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover,
+nav a[aria-current="page"]{
+color:white;
+}
+
+a{
+color:#d4af37;
+}
+
+a:focus-visible{
+outline:2px solid white;
+outline-offset:5px;
 }
 
 .container{
-    max-width:1100px;
-    margin:auto;
-    padding:40px;
+max-width:1100px;
+margin:auto;
+padding:60px 40px;
+}
+
+h1,h2,h3{
+color:#d4af37;
+line-height:1.4;
+}
+
+h1{
+font-size:2.7rem;
+margin-top:0;
+}
+
+h2{
+margin-top:0;
+}
+
+.intro{
+font-size:1.15rem;
+max-width:900px;
+}
+
+.eyebrow{
+color:#d4af37;
+font-size:.8rem;
+font-weight:bold;
+letter-spacing:2px;
+text-transform:uppercase;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin:35px 0;
+}
+
+.stat{
+background:#1b1b1b;
+border-top:2px solid #d4af37;
+padding:25px 15px;
+text-align:center;
+}
+
+.stat strong{
+display:block;
+color:#d4af37;
+font-size:2.5rem;
+line-height:1.3;
+}
+
+.stat span{
+color:#ddd;
+}
+
+.section{
+margin-top:60px;
+}
+
+.section-title{
+font-size:2rem;
+margin-bottom:20px;
 }
 
 .book{
-    display:flex;
-    gap:35px;
-    margin-bottom:70px;
-    align-items:flex-start;
+display:flex;
+gap:35px;
+align-items:flex-start;
+background:#1b1b1b;
+border-left:4px solid #d4af37;
+padding:30px;
+margin-top:30px;
 }
 
 .book img{
-    width:200px;
-    border-radius:8px;
+width:210px;
+max-width:100%;
+height:auto;
+border-radius:8px;
 }
 
 .book-info{
-    flex:1;
+flex:1;
+min-width:0;
 }
 
-h1,h2{
-    color:#d4af37;
+.book-info h2{
+font-size:1.8rem;
+margin-bottom:10px;
 }
 
+.genre{
+color:#ccc;
+font-size:.95rem;
+}
+
+.isbn{
+color:#bbb;
+font-size:.9rem;
+}
+
+.buttons{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin-top:20px;
+}
+
+.button,
 .buttons a{
-    display:inline-block;
-    background:#d4af37;
-    color:#111;
-    text-decoration:none;
-    padding:10px 18px;
-    margin:8px 8px 0 0;
-    border-radius:6px;
-    font-weight:bold;
+display:inline-block;
+background:#d4af37;
+color:#111;
+text-decoration:none;
+padding:12px 20px;
+border-radius:6px;
+font-weight:bold;
+}
+
+.button:hover,
+.buttons a:hover{
+background:#f5f5f5;
+color:#111;
+}
+
+.button.secondary{
+background:transparent;
+color:#d4af37;
+border:1px solid #d4af37;
+}
+
+.button.secondary:hover{
+background:#f5f5f5;
+color:#111;
+}
+
+.card{
+background:#1b1b1b;
+padding:30px;
+margin-top:30px;
+border-left:4px solid #d4af37;
+}
+
+.feature{
+display:flex;
+align-items:flex-start;
+gap:35px;
+flex-wrap:wrap;
+}
+
+.feature img{
+width:240px;
+max-width:100%;
+height:auto;
+border-radius:8px;
+}
+
+.feature-content{
+flex:1;
+min-width:240px;
+}
+
+.portfolio-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+margin-top:30px;
+}
+
+.property{
+background:#1b1b1b;
+padding:30px;
+border-top:2px solid #d4af37;
+}
+
+.property h3{
+font-size:1.5rem;
+margin-top:0;
+}
+
+.property-status{
+color:#bbb;
+font-size:.9rem;
+}
+
+.rights{
+background:#1b1b1b;
+border:1px solid #d4af37;
+padding:35px;
+margin-top:35px;
+}
+
+.cta{
+background:#1b1b1b;
+border:1px solid #d4af37;
+padding:35px;
+margin-top:40px;
+text-align:center;
+}
+
+.cta .buttons{
+justify-content:center;
 }
 
 footer{
-    text-align:center;
-    color:#888;
-    padding:30px;
+text-align:center;
+color:#aaa;
+padding:35px 20px;
+border-top:1px solid #292929;
 }
+
+footer a{
+margin:0 10px;
+}
+
+@media(max-width:700px){
+
+.container{
+padding:35px 20px;
+}
+
+h1{
+font-size:2rem;
+}
+
+.section-title{
+font-size:1.65rem;
+}
+
+.stats,
+.portfolio-grid{
+grid-template-columns:1fr;
+gap:15px;
+}
+
+.book{
+flex-direction:column;
+align-items:center;
+gap:25px;
+padding:22px;
+}
+
+.book-info{
+width:100%;
+}
+
+.feature{
+justify-content:center;
+}
+
+.feature-content{
+min-width:0;
+flex-basis:100%;
+}
+
+.card,
+.property,
+.rights,
+.cta{
+padding:22px;
+}
+
+.buttons{
+flex-direction:column;
+}
+
+.button,
+.buttons a{
+text-align:center;
+}
+
+nav{
+gap:10px 18px;
+}
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+html{
+scroll-behavior:auto;
+}
+
+}
+
 </style>
 
 </head>
@@ -158,101 +452,373 @@ footer{
 <body>
 
 <header>
-<img src="Feos Literary Logo.png" alt="Fedos Literary & Strategic Writing">
+
+<a href="index.html" aria-label="James Fedos homepage">
+
+<img src="Feos Literary Logo.png"
+alt="Fedos Literary &amp; Strategic Writing">
+
+</a>
+
 </header>
 
-<nav>
+<nav aria-label="Main navigation">
+
 <a href="index.html">Home</a>
 <a href="about.html">About</a>
-<a href="books.html">Books</a>
+<a href="books.html" aria-current="page">Books</a>
 <a href="projects.html">Projects</a>
 <a href="actor.html">Actor</a>
 <a href="services.html">Services</a>
 <a href="media.html">Media</a>
 <a href="contact.html">Contact</a>
+
 </nav>
 
-<div class="container">
+<main class="container">
 
-<h1>Published Novels</h1>
+<section>
 
-<p>All titles are available in paperback and eBook through major online retailers.</p>
+<p class="eyebrow">
+Original Fiction &amp; Literary Intellectual Property
+</p>
 
-<hr>
+<h1>Books &amp; Literary Portfolio</h1>
 
-<div class="book">
+<p class="intro">
+Explore the literary world of James Fedos,
+Filipino-American novelist, actor, United States
+Coast Guard veteran, and founder of Fedos Literary
+&amp; Strategic Writing.
+</p>
 
-<img src="No safe landing book cover design.jpeg" alt="No Safe Landing book cover by James Fedos">
+<p>
+From military aviation and political thrillers
+to ambitious historical epics and speculative
+fiction, his work examines power, responsibility,
+human ambition, and the consequences of decisions
+made under extraordinary circumstances.
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<strong>15</strong>
+<span>Completed Novels</span>
+</div>
+
+<div class="stat">
+<strong>3</strong>
+<span>Published Novels</span>
+</div>
+
+<div class="stat">
+<strong>15</strong>
+<span>Novels Listed on Rightscenter</span>
+</div>
+
+</div>
+
+<div class="buttons">
+
+<a href="#published-novels">
+Shop Published Books
+</a>
+
+<a href="#literary-portfolio">
+Explore Literary Properties
+</a>
+
+<a href="#literary-rights">
+Publishing &amp; Rights Inquiries
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="published-novels">
+
+<h2 class="section-title">Published Novels</h2>
+
+<p>
+Explore the commercially available novels of
+James Fedos in paperback and eBook through
+major online retailers.
+</p>
+
+<article class="book" id="no-safe-landing">
+
+<img src="No safe landing book cover design.jpeg"
+alt="No Safe Landing book cover by James Fedos"
+loading="lazy">
 
 <div class="book-info">
+
+<p class="eyebrow">Published Novel</p>
 
 <h2>No Safe Landing</h2>
 
-<p><strong>ISBN-13:</strong> 9798233014758</p>
+<p class="genre">Military Aviation Thriller</p>
 
-<p>A military aviation thriller where every decision carries consequences and every mistake compounds into catastrophe.</p>
+<p class="isbn">
+<strong>ISBN-13:</strong> 9798233014758
+</p>
+
+<p>
+A military aviation thriller where every
+decision carries consequences and every
+mistake compounds into catastrophe.
+</p>
+
+<p>
+Exploring the intersection of operational
+responsibility, institutional pressure,
+and human judgment when the margin for
+error disappears.
+</p>
+
+<h3>Purchase the Novel</h3>
 
 <div class="buttons">
-<a href="https://www.barnesandnoble.com/w/no-safe-landing-james-fedos/1149394633?ean=9798233014758" target="_blank" rel="noopener noreferrer">Barnes & Noble</a>
 
-<a href="https://www.amazon.com/No-Safe-Landing-James-Fedos-ebook/dp/B0GLJ93T7P/" target="_blank" rel="noopener noreferrer">Amazon</a>
+<a href="https://www.barnesandnoble.com/w/no-safe-landing-james-fedos/1149394633?ean=9798233014758"
+target="_blank"
+rel="noopener noreferrer">
+Barnes &amp; Noble
+</a>
 
-<a href="https://www.booksamillion.com/search?query=9798233014758" target="_blank" rel="noopener noreferrer">Books-A-Million</a>
+<a href="https://www.amazon.com/No-Safe-Landing-James-Fedos-ebook/dp/B0GLJ93T7P/"
+target="_blank"
+rel="noopener noreferrer">
+Amazon
+</a>
+
+<a href="https://www.booksamillion.com/search?query=9798233014758"
+target="_blank"
+rel="noopener noreferrer">
+Books-A-Million
+</a>
+
 </div>
 
 </div>
 
-</div>
+</article>
 
-<hr>
+<article class="book" id="abort-condition">
 
-<div class="book">
-
-<img src="Abort Condition.jpg" alt="Abort Condition book cover by James Fedos">
+<img src="Abort Condition.jpg"
+alt="Abort Condition book cover by James Fedos"
+loading="lazy">
 
 <div class="book-info">
+
+<p class="eyebrow">Published Novel</p>
 
 <h2>Abort Condition</h2>
 
-<p><strong>ISBN-13:</strong> 9798233232466</p>
+<p class="genre">Political &amp; Military Thriller</p>
 
-<p>A political and military thriller exploring national security, institutional failure, and the cost of impossible decisions.</p>
+<p class="isbn">
+<strong>ISBN-13:</strong> 9798233232466
+</p>
+
+<p>
+A political and military thriller exploring
+national security, institutional failure,
+and the cost of impossible decisions.
+</p>
+
+<p>
+An examination of leadership, accountability,
+and the consequences that emerge when
+individual responsibility collides with
+the demands of powerful institutions.
+</p>
+
+<h3>Purchase the Novel</h3>
 
 <div class="buttons">
 
-<a href="https://www.barnesandnoble.com/w/abort-condition-james-fedos/1149394290?ean=9798233232466" target="_blank" rel="noopener noreferrer">Barnes & Noble</a>
+<a href="https://www.barnesandnoble.com/w/abort-condition-james-fedos/1149394290?ean=9798233232466"
+target="_blank"
+rel="noopener noreferrer">
+Barnes &amp; Noble
+</a>
 
-<a href="https://www.amazon.com/Abort-Condition-James-Fedos-ebook/dp/B0GLTQ9772/" target="_blank" rel="noopener noreferrer">Amazon</a>
+<a href="https://www.amazon.com/Abort-Condition-James-Fedos-ebook/dp/B0GLTQ9772/"
+target="_blank"
+rel="noopener noreferrer">
+Amazon
+</a>
 
-<a href="https://www.booksamillion.com/search?query=9798233232466" target="_blank" rel="noopener noreferrer">Books-A-Million</a>
+<a href="https://www.booksamillion.com/search?query=9798233232466"
+target="_blank"
+rel="noopener noreferrer">
+Books-A-Million
+</a>
 
 </div>
 
 </div>
 
-</div>
+</article>
 
-<hr>
+<article class="book" id="the-city-that-couldnt-sleep">
 
-<div class="book">
-
-<img src="The City That Couldn't Sleep.jpg" alt="The City That Couldn't Sleep book cover by James Fedos">
+<img src="The City That Couldn't Sleep.jpg"
+alt="The City That Couldn't Sleep book cover by James Fedos"
+loading="lazy">
 
 <div class="book-info">
 
+<p class="eyebrow">Published Novel</p>
+
 <h2>The City That Couldn't Sleep</h2>
 
-<p><strong>ISBN-13:</strong> 9798233039706</p>
+<p class="genre">Speculative Thriller</p>
 
-<p>A speculative thriller examining technology, influence, and the systems quietly shaping modern society.</p>
+<p class="isbn">
+<strong>ISBN-13:</strong> 9798233039706
+</p>
+
+<p>
+A speculative thriller examining technology,
+influence, and the systems quietly shaping
+modern society.
+</p>
+
+<p>
+A narrative exploring the relationship
+between human autonomy, technological
+power, and the institutions that influence
+the world around us.
+</p>
+
+<h3>Purchase the Novel</h3>
 
 <div class="buttons">
 
-<a href="https://www.barnesandnoble.com/w/the-city-that-couldnt-sleep-james-fedos/1149407227?ean=9798233039706" target="_blank" rel="noopener noreferrer">Barnes & Noble</a>
+<a href="https://www.barnesandnoble.com/w/the-city-that-couldnt-sleep-james-fedos/1149407227?ean=9798233039706"
+target="_blank"
+rel="noopener noreferrer">
+Barnes &amp; Noble
+</a>
 
-<a href="https://www.amazon.com/City-That-Couldnt-Sleep-ebook/dp/B0GM24Z7SN/" target="_blank" rel="noopener noreferrer">Amazon</a>
+<a href="https://www.amazon.com/City-That-Couldnt-Sleep-ebook/dp/B0GM24Z7SN/"
+target="_blank"
+rel="noopener noreferrer">
+Amazon
+</a>
 
-<a href="https://www.booksamillion.com/search?query=9798233039706" target="_blank" rel="noopener noreferrer">Books-A-Million</a>
+<a href="https://www.booksamillion.com/search?query=9798233039706"
+target="_blank"
+rel="noopener noreferrer">
+Books-A-Million
+</a>
+
+</div>
+
+</div>
+
+</article>
+
+</section>
+
+<section class="section" id="literary-portfolio">
+
+<p class="eyebrow">
+Completed Original Literary Properties
+</p>
+
+<h2 class="section-title">Beyond the Published Novels</h2>
+
+<p>
+The literary portfolio of James Fedos extends
+beyond his commercially published works,
+encompassing fifteen completed novels,
+including standalone properties, historical
+epics, and multi-volume literary sagas.
+</p>
+
+<p>
+These completed manuscripts provide a foundation
+for potential domestic and international publishing,
+literary representation, rights licensing,
+and film and television adaptation.
+</p>
+
+<article class="card">
+
+<p class="eyebrow">
+Featured Historical Property
+</p>
+
+<div class="feature">
+
+<img src="Ashes of Sherwood Book Cover.png"
+alt="Ashes of Sherwood by James Fedos"
+loading="lazy">
+
+<div class="feature-content">
+
+<h2>Ashes of Sherwood</h2>
+
+<p>
+<strong>
+Not all legends are born. Some are forged in ashes.
+</strong>
+</p>
+
+<p>
+Before Robin Hood. Before the familiar legend.
+There was Kaelen.
+</p>
+
+<p>
+An original historical novel exploring the
+transformation of the man who will become
+the Sheriff of Nottingham.
+</p>
+
+<p>
+Set before the emergence of Robin Hood,
+the novel examines the psychology of power,
+loyalty, responsibility, and the circumstances
+that shape one of literature's most recognizable
+antagonists.
+</p>
+
+<p>
+<em>Ashes of Sherwood</em> is not a Robin Hood
+retelling. It is the story that precedes
+the familiar legend.
+</p>
+
+<p>
+<strong>Status:</strong> Completed manuscript
+with a television adaptation concept.
+</p>
+
+<p>
+<strong>Editorial Recognition:</strong>
+Featured through an author contribution
+published by Nottingham City of Literature,
+part of the UNESCO Creative Cities Network.
+</p>
+
+<div class="buttons">
+
+<a href="https://nottinghamcityofliterature.com/blog/writing-a-villian-ashes-of-sherwood/"
+target="_blank"
+rel="noopener noreferrer">
+Read the Published Article
+</a>
+
+<a href="projects.html">
+Explore Adaptation Projects
+</a>
 
 </div>
 
@@ -260,11 +826,317 @@ footer{
 
 </div>
 
+</article>
+
+<div class="portfolio-grid">
+
+<article class="property">
+
+<p class="eyebrow">Historical Adventure</p>
+
+<h3>The Treasure of Spada</h3>
+
+<p>
+An expansive historical adventure trilogy
+exploring ambition, intrigue, discovery,
+and the consequences of extraordinary
+human pursuits.
+</p>
+
+<p>
+A long-form literary property comprising
+three completed novels.
+</p>
+
+<p class="property-status">
+<strong>Status:</strong> Completed trilogy
+</p>
+
+</article>
+
+<article class="property">
+
+<p class="eyebrow">Historical Saga</p>
+
+<h3>The Mad Priest Saga</h3>
+
+<p>
+A seven-novel historical saga centered on
+the life and journey of Abb&eacute; Faria.
+</p>
+
+<p>
+An ambitious literary undertaking exploring
+a complex historical figure through
+long-form, interconnected storytelling.
+</p>
+
+<p class="property-status">
+<strong>Status:</strong> Seven completed novels
+</p>
+
+</article>
+
+<article class="property">
+
+<p class="eyebrow">Historical Fiction</p>
+
+<h3>The Last Mapmaker of Constantinople</h3>
+
+<p>
+A historical novel set against the backdrop
+of Constantinople, bringing historical
+research and character-driven storytelling
+into an original literary narrative.
+</p>
+
+<p class="property-status">
+<strong>Status:</strong> Completed manuscript
+</p>
+
+</article>
+
+<article class="property">
+
+<p class="eyebrow">Literary Catalog</p>
+
+<h3>Original Intellectual Property</h3>
+
+<p>
+The complete fifteen-novel portfolio spans
+historical fiction, military and political
+thrillers, aviation suspense, speculative
+fiction, and interconnected literary properties.
+</p>
+
+<p>
+Additional manuscript information and
+professional materials are available
+upon request.
+</p>
+
+<a class="button" href="contact.html">
+Request Catalog Information
+</a>
+
+</article>
+
 </div>
+
+</section>
+
+<section class="section" id="literary-rights">
+
+<p class="eyebrow">
+International Publishing &amp; Entertainment
+</p>
+
+<h2 class="section-title">
+Literary Rights &amp; Commercial Opportunities
+</h2>
+
+<div class="rights">
+
+<h3>Rightscenter Literary Portfolio</h3>
+
+<p>
+All fifteen completed novels by James Fedos
+are listed on Rightscenter, providing
+publishing and literary rights professionals
+with an additional avenue for discovering
+his original literary properties.
+</p>
+
+<p>
+Fedos Literary &amp; Strategic Writing welcomes
+professional inquiries from literary agents,
+publishers, foreign-rights professionals,
+film and television producers, production
+companies, and strategic business partners.
+</p>
+
+<h3>Areas of Professional Interest</h3>
+
+<ul>
+
+<li>Domestic and international publishing</li>
+
+<li>Literary representation</li>
+
+<li>Foreign-language and translation rights</li>
+
+<li>Film and television adaptation</li>
+
+<li>Audiobook and additional format opportunities</li>
+
+<li>Literary licensing and strategic partnerships</li>
+
+</ul>
+
+<p>
+Specific rights availability, manuscript
+materials, commercial terms, and adaptation
+opportunities may be discussed directly
+with Fedos Literary &amp; Strategic Writing.
+</p>
+
+<div class="buttons">
+
+<a href="mailto:James.P.Fedos1138@gmail.com?subject=Literary%20Rights%20and%20Publishing%20Inquiry">
+Literary Rights Inquiry
+</a>
+
+<a href="projects.html">
+Film &amp; Television Projects
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Literature in the Media</h2>
+
+<div class="card">
+
+<h3>Nottingham City of Literature</h3>
+
+<p>
+<strong>
+Writing a Villian: Ashes of Sherwood
+</strong>
+</p>
+
+<p>
+An author contribution exploring the man
+behind the Sheriff of Nottingham and
+the creative foundations of
+<em>Ashes of Sherwood</em>.
+</p>
+
+<a class="button"
+href="https://nottinghamcityofliterature.com/blog/writing-a-villian-ashes-of-sherwood/"
+target="_blank"
+rel="noopener noreferrer">
+Read the Article
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>Raindance Film Festival</h3>
+
+<p>
+<strong>
+What Acting Teaches Novelists About Writing
+Characters for the Screen
+</strong>
+</p>
+
+<p>
+An exploration of the relationship between
+acting, literary character development,
+and storytelling for film and television.
+</p>
+
+<a class="button"
+href="https://raindance.org/what-acting-teaches-novelists-about-writing-characters-for-the-screen/"
+target="_blank"
+rel="noopener noreferrer">
+Read the Article
+</a>
+
+</div>
+
+<div class="card">
+
+<h3>Veterans Breakfast Club</h3>
+
+<p>
+James Fedos discusses his journey through
+military service, literature, and finding
+purpose through writing.
+</p>
+
+<a class="button"
+href="https://youtu.be/keioMiP0Zfs"
+target="_blank"
+rel="noopener noreferrer">
+Watch the Interview
+</a>
+
+</div>
+
+<div class="buttons">
+
+<a href="media.html">
+View All Media &amp; Publications
+</a>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Publishing, Media &amp; Professional Inquiries</h2>
+
+<p>
+For literary representation, manuscript requests,
+international publishing, adaptation opportunities,
+author interviews, and professional partnerships,
+please contact James Fedos directly.
+</p>
+
+<p>
+
+<a href="mailto:James.P.Fedos1138@gmail.com">
+James.P.Fedos1138@gmail.com
+</a>
+
+</p>
+
+<div class="buttons">
+
+<a href="contact.html">
+Contact James Fedos
+</a>
+
+<a href="James%20Fedos%20-%20Media%20Kit.pdf"
+target="_blank"
+rel="noopener noreferrer">
+View Official Media Kit
+</a>
+
+</div>
+
+</section>
+
+</main>
 
 <footer>
 
-© James Fedos
+<p>&copy; 2026 James Fedos. All rights reserved.</p>
+
+<p>Fedos Literary &amp; Strategic Writing</p>
+
+<p><em>Words that endure. Stories that move.</em></p>
+
+<p>
+
+<a href="about.html">About</a>
+
+<a href="projects.html">Projects</a>
+
+<a href="media.html">Media</a>
+
+<a href="contact.html">Contact</a>
+
+</p>
 
 </footer>
 
